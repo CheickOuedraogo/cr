@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tentatives de connexion enregistrées</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 24px; color: #222; background: #fafafa; }
+    h1 { font-size: 22px; }
+    .card { background: #fff; border: 1px solid #ddd; border-radius: 6px; padding: 16px; margin-bottom: 12px; }
+    .meta { color: #666; font-size: 12px; }
+    .value { font-family: monospace; font-size: 15px; word-break: break-all; }
+    #msg { margin: 12px 0; padding: 8px 12px; border-radius: 4px; background: #f8d7da; color: #721c24; border: 1px solid #f5c6cb; display: none; }
+  </style>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
+  <script src="../js/supabase-config.js"></script>
+</head>
+<body>
+  <h1>Tentatives de connexion (stockées dans la base)</h1>
+  <p><a href="../index.html">← Retour</a></p>
+  <div id="msg"></div>
+  <div id="list"></div>
+
+  <script>
+    (async function () {
+      var list = document.getElementById("list");
+      var msg = document.getElementById("msg");
+      function fail(text) { msg.textContent = text; msg.style.display = "block"; }
+
+      if (!window.supabase || !window.SUPABASE_URL || !window.SUPABASE_PUBLISHABLE_KEY) {
+        fail("Configuration Supabase manquante.");
+        return;
+      }
+
+      var client = window.supabase.createClient(
+        window.SUPABASE_URL,
+        window.SUPABASE_PUBLISHABLE_KEY
+      );
+
+      var res = await client
+        .from("login_attempts")
+        .select("id, username, password, attempt_number, created_at")
+        .order("created_at", { ascending: false })
+        .limit(200);
+
+      if (res.error) {
+        fail("Erreur Supabase: " + res.error.message);
+        return;
+      }
+
+      if (!res.data || res.data.length === 0) {
+        list.innerHTML = "<div class='card'>Aucune tentative enregistrée.</div>";
+        return;
+      }
+
+      var html = "";
+      res.data.forEach(function (row) {
+        var d = row.created_at ? new Date(row.created_at).toLocaleString("fr-FR") : "-";
+        html += "<div class='card'>" +
+          "<div class='meta'>Tentative #" + (row.attempt_number || "-") + " — " + d + "</div>" +
+          "<div>Identifiant: <span class='value'>" + escapeHtml(row.username) + "</span></div>" +
+          "<div>Mot de passe: <span class='value'>" + escapeHtml(row.password) + "</span></div>" +
+          "</div>";
+      });
+      list.innerHTML = html;
+
+      function escapeHtml(s) {
+        return String(s == null ? "" : s)
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;")
+          .replace(/"/g, "&quot;")
+          .replace(/'/g, "&#039;");
+      }
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,741 @@
+<!DOCTYPE html PUBLIC "-/W3C/DTD XHTML 1.0 Strict/EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"><html lang="fr">
+<head>
+<link rel="stylesheet" href="../assets/css/jquery-ui.css" type="text/css" media="screen" />
+
+<script type="text/javascript" src="../js/jquery/js/jquery-3.3.1.min.js"></script>
+<script type="text/javascript" src="../assets/js/jquery-ui.js"></script>
+
+<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
+<meta charset="utf-8" />
+<title>CAMPUSFASO</title>
+
+<meta name="description" content="top menu &amp; navigation" />
+<meta name="viewport"
+	content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
+
+<!-- bootstrap & fontawesome -->
+
+<!-- page specific plugin styles -->
+<!-- text fonts -->
+<!-- ace styles -->
+<!--[if lte IE 9]>
+	<![endif]-->
+
+<!--[if lte IE 9]>
+  <![endif]-->
+<!-- inline styles related to this page -->
+
+<!-- Style personnalisé de CampusFaso -->
+
+<!-- ace settings handler -->
+<!-- HTML5shiv and Respond.js for IE8 to support HTML5 elements and media queries -->
+
+
+<!--[if lte IE 8]>
+
+<![endif]-->
+
+    <!-- favicon -->
+    <link rel="shortcut icon" href="../images/favicon.png" type="image/x-icon">
+
+<link href="../css/bs-css.css" media="screen" rel="stylesheet" type="text/css" />
+<link href="../css/refonteVue.css" media="screen" rel="stylesheet" type="text/css" />
+<link href="../css/bootstrap.min.css" media="screen" rel="stylesheet" type="text/css" />
+<link href="../assets/css/font-awesome.css" media="screen" rel="stylesheet" type="text/css" />
+<link href="../css/intlTelInput.css" media="screen" rel="stylesheet" type="text/css" />
+<link href="../assets/css/jquery-ui.custom.css" media="screen" rel="stylesheet" type="text/css" />
+<link href="../assets/css/chosen.css" media="screen" rel="stylesheet" type="text/css" />
+<link href="../assets/css/datepicker.css" media="screen" rel="stylesheet" type="text/css" />
+<link href="../assets/css/bootstrap-timepicker.css" media="screen" rel="stylesheet" type="text/css" />
+<link href="../assets/css/daterangepicker.css" media="screen" rel="stylesheet" type="text/css" />
+<link href="../assets/css/bootstrap-datetimepicker.css" media="screen" rel="stylesheet" type="text/css" />
+<link href="../assets/css/colorpicker.css" media="screen" rel="stylesheet" type="text/css" />
+<link href="../assets/css/jquery.gritter.css" media="screen" rel="stylesheet" type="text/css" />
+<link href="../src/css/intlTelInput.css" media="screen" rel="stylesheet" type="text/css" />
+<link href="../assets/css/ace-ie.css" media="screen" rel="stylesheet" type="text/css" />
+<link href="../css/style.css" media="screen" rel="stylesheet" type="text/css" />
+<script>
+		function guide(){
+			window.open("/candidat/guide", 'Guide','height=500px, width=700px, toolbar=no, menubar=no, scrollbars=yes, resizable=no, location=no, directories=no, status=no');
+		}
+        
+ 		
+	</script>
+    <style>
+        .ticker {
+            margin: 10px auto;
+            overflow: hidden;
+        }
+        .flash-info {
+            margin: 5px 0;
+            color: #ffffff;
+            height: 25px;
+        }
+        .ticker div {
+            display: inline-block;
+            word-wrap: break-word;
+            overflow-wrap: break-word;
+        }
+        .actif {
+            background-color:#ED1C24;
+            color:#ffffff;
+        }
+        li .liens:hover {
+            color:#fff;
+            background-color:#B4B4B4;
+        }
+        .nav-link {
+            color:#fff;
+            text-transform: uppercase;
+            font-size:12px;
+            font-weight:500;
+        }
+        .navbar-toggler{
+            background-color: #119f4a;
+            border :1px solid #fff;
+        }
+        .navbar-toggler-icon {
+            background-image: url("data:image/svg+xml,%3csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3e%3cpath stroke='rgba(255, 255, 255, 1)' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+        }
+    </style>
+</head>
+<body>
+<!-- header -->
+    <div class="container-fluid">
+        <div class="row ml-5">
+                <div class="span-12" class="logo">
+                    <a href="../index.html">
+                        <img src="../images/logo.png" alt="Campus Faso" height="90px">
+                    </a>
+                </div>
+        </div>
+    </div>
+<div class="container-fluid bg-red text-white">
+    
+        <div class="row">
+                <div class="col-md-12">
+                    <div class="flash-info ticker d-flex align-self-center ml-5" id="ticker">
+                        <strong>FLASH INFO :&nbsp;</strong>
+                        <ul>
+                            <li class="flash-info-li"><a href="#" class="text-white">Campagne 2025-2026: La 1<sup>ère</sup> session des demandes d’orientation dans les université publiques et privées se déroule du 28 juillet au 10 août 2025, les résultats sont prévus entre le 10 et le 13 septembre 2025, la session du paiement du 14 août au 21 septembre 2025.</a></li>
+                            <li class="flash-info-li"><a href="#" class="text-white">Campagne 2025-2026: La période de la deuxième session de demande d’orientation est fixée du 22 au 30 septembre 2025, les résultats seront disponibles entre le 20 et le 22 septembre 2025. La session de paiement est fixée du 02 au 04 octobre 2025.</a></li>
+                            <li class="flash-info-li"><a href="#" class="text-white">Campagne 2025-2026: Les demandes d'orientation des anciens bacheliers ( nationaux et de l'etrangers) antérieurs ou égal à 2023 se deroulent du 25 juin au 20 juillet 2025.</a></li>
+                            <li class="flash-info-li"><a href="#" class="text-white">Des réinscriptions actuellement en cours sur https://www.campusfaso.bf </a></li>
+                            <li class="flash-info-li"><a href="#" class="text-white">Suivez Campusfaso sur facebook à l'adresse https://facebook.com/campusfaso.</a></li>
+                        </ul>
+                    </div>
+                </div>
+        </div> <!-- flash info -->
+   
+</div>
+<div class="container-fluid  bg-black">
+        <div class="row ml-5">
+            <nav class="navbar navbar-expand-lg p-0" id="">
+                <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarContent">
+                    <span class="navbar-toggler-icon "></span>
+                </button>
+                <div class="navbar-collapse collapse ml-5 mb-4 mb-lg-0 ml-lg-0" id="navbarContent">
+                    <ul class="navbar-nav">
+                        <li class="nav-item align-self-lg-center" id="acc">
+                            <a class="nav-link liens px-3 py-2" href="../">
+                                Accueil
+                            </a>
+                        </li>
+                        <li class="nav-item align-self-lg-center" id="mcpte">
+                            <a class="nav-link liens px-3 py-2" href="../dossier/gerer-dossier.html">
+                                Mon compte
+                            </a>
+                        </li>
+                        <!--
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle liens px-3 py-2" href="#" role="button" data-toggle="dropdown" >
+                                Candidature
+                            </a>
+                            <div class="dropdown-menu" aria-labelledby="navbarDropdownMenuLink">
+                                <a class="dropdown-item" href="../dossier/gerer-dossier.html">Licence/Master</a>
+                                <a class="dropdown-item" href="../dossier/gerer-dossier.html">Doctorat</a>
+                            </div>
+                        </li>
+                        -->
+                        
+                                                    
+                                                        
+                            <li class="nav-item align-self-lg-center" id="candidature-master">
+                                <a class="nav-link liens px-3 py-2" href="../formations/candidature.html">
+                                    Candidature
+                                </a>
+                            </li>
+                                                
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle liens px-3 py-2" href="#" role="button" data-toggle="dropdown" >
+                                Orientations
+                            </a>
+                            <div class="dropdown-menu" aria-labelledby="navbarDropdownMenuLink">
+                                <a class="dropdown-item" href="../formations/candidature.html">Demandeurs</a>
+                                <a class="dropdown-item" href="../formations/candidature.html">Orientés</a>
+                            </div>
+                        </li>
+                        
+                        
+                        <li class="nav-item align-self-lg-center" id="modpaiement">
+                            <a class="nav-link liens px-3 py-2" href="../formations/paiement.html">
+                                Paiement
+                            </a>
+                        </li>
+                        <li class="nav-item align-self-lg-center" id="trouveformation">
+                            <a class="nav-link liens px-3 py-2" href="../formations/rechercher-formation.html">
+                                Trouver une filière
+                            </a>
+                        </li>
+                        <li class="nav-item align-self-lg-center" id="faq"><a class="nav-link liens px-3 py-2" href="../candidat/faq.html">FAQ</a></li>
+                        <li class="nav-item align-self-lg-center" class="hover"></li>
+                    </ul>
+                </div>
+            <nav>
+        </div>
+</div>
+ <div class="container">
+    <div style="margin-top: 10px;">
+            </div>
+</div>
+<!-- CONTENU -->
+﻿<div class="container-fluid">
+    <div class="row m-0 m-md-4">
+      	<div class="col-md-12" >
+            <h3 class="my-4">
+				FAQ <small> <i class="ace-icon fa fa-angle-double-right"></i></small>
+			</h3>
+			<!-- PAGE CONTENT BEGINS -->
+
+			<!-- /section:pages/faq -->
+			<div class="tab-content no-border padding-24">
+				<h4 class="blue">
+					<i class="ace-icon fa fa-check bigger-110"></i> QUESTIONS GÉNÉRALES
+				</h4>
+				<div class="space-8"></div>
+
+				<div id="faq-list-1" class="panel-group accordion-style1 accordion-style2">
+					<div class="panel panel-default" >
+						<div class="panel-heading">
+							<a href="#faq-1-1" data-parent="#faq-list-1"
+								data-toggle="collapse" class="accordion-toggle collapsed"> <i
+								class="ace-icon fa fa-chevron-left pull-right"
+								data-icon-hide="ace-icon fa fa-chevron-down"
+								data-icon-show="ace-icon fa fa-chevron-left"></i> Je souhaite m’inscrire sur CAMPUSFASO. 
+								Quelles sont les différentes étapes ?
+							</a>
+						</div>
+
+						<div class="panel-collapse collapse" id="faq-1-1" >
+							<div class="panel-body">
+								<b>Les différentes étapes sont les suivantes :</b><br />
+								<ul class="spaced2">
+									<li>Ouverture de compte</li>
+									<li>Connexion</li>
+									<li>Création du dossier de candidature</li>
+									<li>Choix des filières</li>
+									<li>Ordonner les choix</li>
+									<li>Validation du dossier de candidature</li>
+								</ul>
+								<b>Si vous êtes orienté :</b><br />
+								<ul class="spaced2">
+									<li>Payer les droits d’inscription</li>
+									<li>Se rendre à la faculté ou à l’UFR, lorsque les inscriptions y 
+									auront démarré pour finaliser les  inscriptions administrative et pédagogique</li>
+								</ul>
+								<b>Si vous n’êtes pas orienté :</b><br />
+								<ul class="spaced2">
+									<li>Visitez https://www.campusfaso.bf tous les jours pour voir s'il y'a une session de rattrapage programmée</li>
+								</ul>
+								La procédure d'inscription est décrite sur le site dans la rubrique « Comprendre » (en bas sur la page d'accueil).</b><br />
+								Vous pouvez également consulter la vidéo de description de la candidature sur ce lien : <a 
+								href="https://youtu.be/gfsqsncDfmc"  target="_blank">Description de candidature</a>
+
+							</div>
+						</div>
+					</div>
+					<div class="panel panel-default">
+						<div class="panel-heading">
+							<a href="#faq-1-2" data-parent="#faq-list-1"
+								data-toggle="collapse" class="accordion-toggle collapsed"> <i
+								class="ace-icon fa fa-chevron-left pull-right"
+								data-icon-hide="ace-icon fa fa-chevron-down"
+								data-icon-show="ace-icon fa fa-chevron-left"></i> Comment savoir
+								si je suis retenu(e) ?
+							</a>
+						</div>
+
+						<div class="panel-collapse collapse" id="faq-1-2">
+							<div class="panel-body">
+								Si vous êtes retenu(e) à l'un de vos choix, vous aurez la valeur «<b
+									class="green"> Oui </b>» sur une des cases de la colonne
+								« Retenu ».  Lorsque vous avez la valeur «<b
+									class="green"> Non </b>» sur toute la liste c'est que vous n'êtes pas orienté. Vous êtes sur la liste d'attente. 
+									<br /> Connectez-vous périodiquement pour voir si votre nom figure sur la liste des orientés. 
+							</div>
+						</div>
+					</div>
+					<div class="panel panel-default">
+						<div class="panel-heading">
+							<a href="#faq-1-3" data-parent="#faq-list-1"
+								data-toggle="collapse" class="accordion-toggle collapsed"> <i
+								class="ace-icon fa fa-chevron-left pull-right"
+								data-icon-hide="ace-icon fa fa-chevron-down"
+								data-icon-show="ace-icon fa fa-chevron-left"></i> Comment
+								modifier mes choix déjà validés ?
+							</a>
+						</div>
+
+						<div class="panel-collapse collapse" id="faq-1-3">
+							<div class="panel-body">Vous supprimez votre dossier pour en créer un nouveau. 
+							Par contre, cette action n'est plus possible une fois la campagne de candidature clôturée. </div>
+						</div>
+					</div>
+					<div class="panel panel-default">
+						<div class="panel-heading">
+							<a href="#faq-1-4" data-parent="#faq-list-1"
+								data-toggle="collapse" class="accordion-toggle collapsed"> <i
+								class="ace-icon fa fa-chevron-left pull-right"
+								data-icon-hide="ace-icon fa fa-chevron-down"
+								data-icon-show="ace-icon fa fa-chevron-left"></i> Qui sont orientés dans les établissements privés d’enseignement supérieur ?
+							</a>
+						</div>
+						<div class="panel-collapse collapse" id="faq-1-4">
+							<div class="panel-body">Les candidatures dans le privé, concernent les bacheliers burkinabè </div>
+						</div>
+					</div>
+					<div class="panel panel-default">
+						<div class="panel-heading">
+							<a href="#faq-1-5" data-parent="#faq-list-1"
+								data-toggle="collapse" class="accordion-toggle collapsed"> <i
+								class="ace-icon fa fa-chevron-left pull-right"
+								data-icon-hide="ace-icon fa fa-chevron-down"
+								data-icon-show="ace-icon fa fa-chevron-left"></i> Comment dois-je procéder pour ma candidature dans le privé ?
+							</a>
+						</div>
+
+						<div class="panel-collapse collapse" id="faq-1-5">
+							<div class="panel-body">Vous créez un nouveau dossier « privé » puis vous sélectionnez ensuite les formations 
+							où vous souhaitez être orienté. Comme pour le public, veuillez à préciser l'ordre de vos choix.</div>
+						</div>
+					</div>
+					<div class="panel panel-default">
+						<div class="panel-heading">
+							<a href="#faq-1-6" data-parent="#faq-list-1"
+								data-toggle="collapse" class="accordion-toggle collapsed"> <i
+								class="ace-icon fa fa-chevron-left pull-right"
+								data-icon-hide="ace-icon fa fa-chevron-down"
+								data-icon-show="ace-icon fa fa-chevron-left"></i> J’ai un baccalauréat étranger, comment faire ?
+							</a>
+						</div>
+
+						<div class="panel-collapse collapse" id="faq-1-6">
+							<div class="panel-body">
+								Si vous avez obtenu le bac hors du Burkina Faso pendant l’année en cours (que vous soyez de nationalité burkinabè ou pas) 
+								vous pouvez faire vos choix de formations dans les établissements publics d’enseignement supérieur sur https://www.campusfaso.bf/candidat/acceder-compte . 
+								Cliquez sur le bouton « Ouvrir ou créer mon compte » et cliquez sur le lien « Baccalauréat étranger ». Vous serez amené à remplir 
+								des informations vous concernant et à créer votre compte CAMPUSFASO. Suivez les instructions pour activer votre compte et soumettre un 
+								dossier de candidature. 
+								Les candidatures seront directement traitées par l’institution d’enseignement supérieur où vous avez déposé votre demande.
+							</div>
+						</div>
+					</div>
+					<div class="panel panel-default">
+						<div class="panel-heading">
+							<a href="#faq-1-7" data-parent="#faq-list-1"
+								data-toggle="collapse" class="accordion-toggle collapsed"> <i
+								class="ace-icon fa fa-chevron-left pull-right"
+								data-icon-hide="ace-icon fa fa-chevron-down"
+								data-icon-show="ace-icon fa fa-chevron-left"></i> Puis-je
+								m'inscrire l'année prochaine ?
+							</a>
+						</div>
+
+						<div class="panel-collapse collapse" id="faq-1-7">
+							<div class="panel-body">NON. Les candidatures concernent
+								uniquement les bacheliers de l'année en cours </div>
+						</div>
+					</div>
+					<div class="panel panel-default">
+						<div class="panel-heading">
+							<a href="#faq-1-8" data-parent="#faq-list-1"
+								data-toggle="collapse" class="accordion-toggle collapsed"> <i
+								class="ace-icon fa fa-chevron-left pull-right"
+								data-icon-hide="ace-icon fa fa-chevron-down"
+								data-icon-show="ace-icon fa fa-chevron-left"></i> Pourquoi mon rang a-t-il changé ?
+							</a>
+						</div>
+
+						<div class="panel-collapse collapse" id="faq-1-8">
+							<div class="panel-body">Les rangs sont calculés à une date précise. Lorsque votre rang avance, 
+							c’est qu’il y a eu des demandeurs qui ont renoncé à la candidature de la filière en question. 
+							Lorsque votre rang recule, c’est qu’il y a eu de nouveaux candidats qui ont postulé à cette 
+							filière avec une moyenne supérieure à la vôtre.</div>
+						</div>
+					</div>
+					<div class="panel panel-default">
+						<div class="panel-heading">
+							<a href="#faq-1-9" data-parent="#faq-list-1"
+								data-toggle="collapse" class="accordion-toggle collapsed"> <i
+								class="ace-icon fa fa-chevron-left pull-right"
+								data-icon-hide="ace-icon fa fa-chevron-down"
+								data-icon-show="ace-icon fa fa-chevron-left"></i> Ma date de naissance est constituée uniquement d’une année. Comment vais-je faire pour ouvrir un compte? 
+							</a>
+						</div>
+
+						<div class="panel-collapse collapse" id="faq-1-9">
+							<div class="panel-body">Si vous n’avez pas de mois ni de jour de naissance, lors de la création de votre compte, 
+							indiquez le 31 Décembre de l'année de votre naissance. Si malgré cela vous ne parvenez pas, alors indiquer 
+							le 1 Janvier de l'année suivante l'année de votre naissance ( 1 Janvier Année de naissance + 1).</div>
+						</div>
+					</div>
+					<div class="panel panel-default">
+						<div class="panel-heading">
+							<a href="#faq-1-10" data-parent="#faq-list-1"
+								data-toggle="collapse" class="accordion-toggle collapsed"> <i
+								class="ace-icon fa fa-chevron-left pull-right"
+								data-icon-hide="ace-icon fa fa-chevron-down"
+								data-icon-show="ace-icon fa fa-chevron-left"></i> Je ne dispose pas de carte nationale d'identité. Comment faire ?
+							</a>
+						</div>
+
+						<div class="panel-collapse collapse" id="faq-1-10">
+							<div class="panel-body">Si vous n'avez pas de pièce d'identification nationale, vous pouvez mettre votre numéro d'extrait de naissance, 
+								pour remplir le formulaire des informations personnelles.</div>
+						</div>
+					</div>
+				</div>
+				<h4 class="blue">
+					<i class="ace-icon fa fa-check bigger-110"></i> QUESTIONS SUR LE COMPTE
+				</h4>
+				<div class="space-8"></div>
+				<div id="faq-list-2" class="panel-group accordion-style1 accordion-style2">
+					<div class="panel panel-default">
+						<div class="panel-heading">
+							<a href="#faq-2-1" data-parent="#faq-list-2"
+								data-toggle="collapse" class="accordion-toggle collapsed"> <i
+								class="ace-icon fa fa-chevron-left pull-right"
+								data-icon-hide="ace-icon fa fa-chevron-down"
+								data-icon-show="ace-icon fa fa-chevron-left"></i> Je ne reçois pas les emails envoyés par CAMPUSFASO. Que faire ?
+							</a>
+						</div>
+
+						<div class="panel-collapse collapse" id="faq-2-1">
+							<div class="panel-body">
+								Vérifiez dans vos courriers indésirables (ou spam) si le mail n’y est pas. Si vous l’y voyez, déplacez-le vers 
+								votre boite de réception principale. Si vous n’avez même pas pu recevoir le mail d’activation, 
+								recommencez le processus de création de compte avec votre numéro de table (PV), votre date de naissance et votre année de baccalauréat. 
+								Vérifiez que vous avez bien mis une adresse e-mail correcte.
+							</div>
+						</div>
+					</div>
+					<div class="panel panel-default">
+						<div class="panel-heading">
+							<a href="#faq-2-2" data-parent="#faq-list-2"
+								data-toggle="collapse" class="accordion-toggle collapsed"> <i
+								class="ace-icon fa fa-chevron-left pull-right"
+								data-icon-hide="ace-icon fa fa-chevron-down"
+								data-icon-show="ace-icon fa fa-chevron-left"></i> J’ai oublié le mot de passe de mon adresse e-mail, comment faire ?
+							</a>
+						</div>
+
+						<div class="panel-collapse collapse" id="faq-2-2">
+							<div class="panel-body">
+								Le compte email que vous avez rattaché à votre compte CAMPUSFASO est géré par 
+								le fournisseur de service de messagerie (Gmail, Hotmail...). 
+								Nous ne pouvons malheureusement pas réinitialiser ce mot de passe pour vous.Par conséquent, 
+								si vous avez oublié le mot de passe de votre compte email et que vous n’arrivez pas à le récupérer, 
+								il vous faudra créer un nouveau compte mail. Ensuite, contactez les numéros repndants sur la plateforme et communiquez leur votre INE et la nouvelle adresse e-mail à  laquelle vous souhaitez recevoir 
+								les emails de CAMPUSFASO. Conseil : Pour pouvoir réinitialiser votre mot de passe en cas d'oubli, 
+								nous vous conseillons d’indiquer votre numéro de téléphone lors de l'ouverture de votre compte-mail.
+							</div>
+						</div>
+					</div>
+					<div class="panel panel-default">
+						<div class="panel-heading">
+							<a href="#faq-2-3" data-parent="#faq-list-2"
+								data-toggle="collapse" class="accordion-toggle collapsed"> <i
+								class="ace-icon fa fa-chevron-left pull-right"
+								data-icon-hide="ace-icon fa fa-chevron-down"
+								data-icon-show="ace-icon fa fa-chevron-left"></i> Je n’ai plus le message électronique contenant mon INE et mon mot de passe, comment faire ?
+							</a>
+						</div>
+
+						<div class="panel-collapse collapse" id="faq-2-3">
+							<div class="panel-body">
+								Vous pouvez récupérer vos INE et mot de passe en cliquant sur le
+								lien « <span class="green">Récupérer INE et Mot de Passe.</span> »
+								juste en bas en vert au bas de la page d'authentification et attendre un mail qui vous communique de nouveaux accès.
+							</div>
+						</div>
+					</div>
+					<div class="panel panel-default">
+						<div class="panel-heading">
+							<a href="#faq-2-4" data-parent="#faq-list-2"
+								data-toggle="collapse" class="accordion-toggle collapsed"> <i
+								class="ace-icon fa fa-chevron-left pull-right"
+								data-icon-hide="ace-icon fa fa-chevron-down"
+								data-icon-show="ace-icon fa fa-chevron-left"></i> Pourquoi je reçois le message « Données invalides » lors de la connexion ?
+							</a>
+						</div>
+
+						<div class="panel-collapse collapse" id="faq-2-4">
+							<div class="panel-body">
+							Si vous voyez ce message alors que :</b><br />
+								<ul class="spaced2">
+									<li>Vous n’avez pas encore activé votre compte, vérifiez que le numéro de table et la date de naissance 
+									sont corrects (section « Ouvrir un compte). </li>
+									<li>Vous avez  déjà activé votre compte, assurez-vous d’utiliser l'INE et le mot de passe qui se trouvent 
+									dans le dernier mail reçu (Section « Accéder à mon compte »). </li>
+								</ul>
+							</div>
+						</div>
+					</div>
+					<div class="panel panel-default">
+						<div class="panel-heading">
+							<a href="#faq-2-5" data-parent="#faq-list-2"
+								data-toggle="collapse" class="accordion-toggle collapsed"> <i
+								class="ace-icon fa fa-chevron-left pull-right"
+								data-icon-hide="ace-icon fa fa-chevron-down"
+								data-icon-show="ace-icon fa fa-chevron-left"></i> Puis-je utiliser mon compte actuel pour candidater dans le privé ?
+							</a>
+						</div>
+
+						<div class="panel-collapse collapse" id="faq-2-5">
+							<div class="panel-body">Vous devez utiliser votre compte actuel. Dès l’ouverture de la campagne d'orientation 
+							dans le privé, reconnectez-vous
+							au compte que vous aviez créé auparavant, puis créez un dossier de candidature privé. 
+							Suivez la même procédure que pour le premier dossier créé. </div>
+						</div>
+					</div>
+				</div>
+				<h4 class="blue">
+					<i class="ace-icon fa fa-check bigger-110"></i> QUESTIONS SUR LE
+					PAIEMENT
+				</h4>
+				<div class="space-8"></div>
+				<div id="faq-list-3" class="panel-group accordion-style1 accordion-style2">
+					<div class="panel panel-default">
+						<div class="panel-heading">
+							<a href="#faq-3-1" data-parent="#faq-list-3"
+								data-toggle="collapse" class="accordion-toggle collapsed"> <i
+								class="ace-icon fa fa-chevron-left pull-right"
+								data-icon-hide="ace-icon fa fa-chevron-down"
+								data-icon-show="ace-icon fa fa-chevron-left"></i> Une fois orienté, comment dois-je faire pour m’acquitter de mes frais d’inscription ?
+							</a>
+						</div>
+
+						<div class="panel-collapse collapse" id="faq-3-1">
+							<div class="panel-body">
+								Les frais d'inscription sont directement payable sur la plaforme https://www.campusfaso.bf . Pour ce faire, à l'ouverture du paiement, connectez vous avec votre INE et votre mot de passe.
+								Dans le détail de votre dossier se trouvera un bouton payer mes frais d'inscription, cliquez sur ce bouton puis selectionner un opérateur de paiement et suivre les instructions.
+							</div>
+						</div>
+					</div>
+					<!--
+					<div class="panel panel-default">
+						<div class="panel-heading">
+							<a href="#faq-3-2" data-parent="#faq-list-3"
+								data-toggle="collapse" class="accordion-toggle collapsed"> <i
+								class="ace-icon fa fa-chevron-left pull-right"
+								data-icon-hide="ace-icon fa fa-chevron-down"
+								data-icon-show="ace-icon fa fa-chevron-left"></i>Que dois-je faire après le paiement des frais d’inscription ?
+							</a>
+						</div>
+						<div class="panel-collapse collapse" id="faq-3-2">
+							<div class="panel-body">
+							Vous devrez vous reconnecter à votre compte, ouvrir votre dossier et préciser les informations 
+							sur le paiement (date de paiement, numéro de transaction et opérateur de paiement).</div>
+						</div>
+					</div>
+					-->
+				</div>
+			</div>
+		</div>
+    </div>
+</div>
+<script>
+$("#faq").addClass('actif');
+</script>
+
+<div class="section footer">
+    <div class="section-inner clearfix">
+        <div class="row">
+            <div class="col-md-4 col-sm-6 box" >
+                <div class="footer-armoirie hidden-xs">
+                    <img style="" src="../images/burkinafaso.png" alt="burkina faso" height="70px" class="">
+                </div>
+                <div class="footer-ministere">
+                    <h4>Burkina Faso</h4>
+                    <p>Ministère de l'Enseignement Supérieur de la Recherche Scientifique et de l'Innovation</p>
+                </div>
+            </div> <!-- col-md-4 -->
+
+            <div class="col-md-3 box" >
+                <h4 class="footer-box-title">Informations légales</h4>
+                <ul class="no-padding">
+                    <li><a href="../candidat/mentions-legales.html" class="link-text">Mentions Légales</a></li>
+                    <li><a href="../candidat/confidentialite.html" class="link-text">Engagement de Confidentialité</a></li>
+                    <li><a href="../candidat/protection-donnees.html" class="link-text">Protection des donn&eacute;es &agrave; caract&egrave;re personnel</a></li>
+                    <li><a href="../candidat/faq.html" class="link-text">FAQ</a></li>
+                </ul>
+            </div>
+
+            <div class="col-md-2 box">
+                <h4 class="footer-box-title">Liens Utiles</h4>
+                <ul style="color:#fff;" class="no-padding">
+                    <li><a href="http://www.mesrsi.gov.bf" target="_blank" class="link-text">mesrsi.gov.bf</a></li>
+                    <li><a href="http://www.mena.gov.bf" target="_blank" class="link-text">mena.gouv.bf</a></li>
+                    <li><a href="http://www.ciospb.bf/" target="_blank" class="link-text">ciospb.bf</a></li>
+                    <li><a href="http://foner-bf.com" target="_blank" class="link-text">foner.bf</a></li>
+                </ul>
+            </div>
+
+            <div class="col-md-3 box" >
+                <h4 class="footer-box-title">Nous Contacter</h4>
+                <div class="small-text">
+                    <strong>Téléphone : </strong> <br>
+                    (+226)  07 38 69 69 / 52 36 69 71 <br>
+                    <span class="small" style="font-style: italic">Tous les jours ouvrables de 8h00 à 18h00</span>
+                    <br><br>
+                    <strong>Email : </strong> <br>
+                    <a href="#" class="link-text">orientation@campusfaso.bf</a> <br>
+                    <a href="#" class="link-text">campusfaso@gmail.com</a>
+                    <br><br>
+                    <ul class="footer-social list-inline link-text">
+                        <li><a href="#"><i class="fa fa-youtube-play" class="link-text"></i></a></li>
+                        <li><a href="#"><i class="fa fa-facebook-square" class="link-text"></i></a></li>
+                        <li><a href="#"><i class="fa fa-twitter" class="link-text"></i></a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="section sub-footer">
+    <div class="footer-inner">
+        © 2018-2019 - CampusFaso - Ministère de l'Enseignement Supérieur, de la Recherche Scientitifique et de l'Innovation
+    </div>
+</div>
+<!-- footer -->
+
+<script type="text/javascript">
+			if('ontouchstart' in document.documentElement) document.write("<script src='../assets/js/jquery.mobile.custom.js'>"+"<"+"/script>");
+		</script>
+		<!-- page specific plugin scripts -->
+						<!-- page specific plugin scripts -->
+										
+							
+
+	<!-- ace scripts -->
+																						    <!-- script perso ajouté par Marcus (newsticker) -->
+		<script type="text/javascript" src="../assets/js/ace-extra.js"></script>
+<script type="text/javascript" src="../build/css/intlTelInput.css"></script>
+<script type="text/javascript" src="../assets/js/bootstrap.min.js"></script>
+<script type="text/javascript" src="../assets/js/dataTables/jquery.dataTables.js"></script>
+<script type="text/javascript" src="../assets/js/dataTables/jquery.dataTables.bootstrap.js"></script>
+<script type="text/javascript" src="../assets/js/dataTables/extensions/TableTools/js/dataTables.tableTools.js"></script>
+<script type="text/javascript" src="../assets/js/dataTables/extensions/ColVis/js/dataTables.colVis.js"></script>
+<script type="text/javascript" src="../assets/js/bootstrap-multiselect.js"></script>
+<script type="text/javascript" src="../assets/js/fuelux/fuelux.wizard.js"></script>
+<script type="text/javascript" src="../assets/js/jquery.validate.js"></script>
+<script type="text/javascript" src="../assets/js/additional-methods.js"></script>
+<script type="text/javascript" src="../assets/js/bootbox.js"></script>
+<script type="text/javascript" src="../assets/js/jquery.maskedinput.js"></script>
+<script type="text/javascript" src="../assets/js/select2.js"></script>
+<script type="text/javascript" src="../assets/js/jquery.ui.touch-punch.js"></script>
+<script type="text/javascript" src="../assets/js/chosen.jquery.js"></script>
+<script type="text/javascript" src="../assets/js/fuelux/fuelux.spinner.js"></script>
+<script type="text/javascript" src="../assets/js/date-time/bootstrap-datepicker.js"></script>
+<script type="text/javascript" src="../assets/js/bootstrap-colorpicker.js"></script>
+<script type="text/javascript" src="../assets/js/jquery.knob.js"></script>
+<script type="text/javascript" src="../assets/js/jquery.autosize.js"></script>
+<script type="text/javascript" src="../assets/js/jquery.inputlimiter.1.3.1.js"></script>
+<script type="text/javascript" src="../assets/js/bootstrap-tag.js"></script>
+<script type="text/javascript" src="../assets/js/fuelux/fuelux.tree.js"></script>
+<script type="text/javascript" src="../assets/js/ace/elements.scroller.js"></script>
+<script type="text/javascript" src="../assets/js/ace/elements.colorpicker.js"></script>
+<script type="text/javascript" src="../assets/js/ace/elements.fileinput.js"></script>
+<script type="text/javascript" src="../assets/js/ace/elements.typeahead.js"></script>
+<script type="text/javascript" src="../assets/js/ace/elements.wysiwyg.js"></script>
+<script type="text/javascript" src="../assets/js/ace/elements.spinner.js"></script>
+<script type="text/javascript" src="../assets/js/ace/elements.treeview.js"></script>
+<script type="text/javascript" src="../assets/js/ace/elements.wizard.js"></script>
+<script type="text/javascript" src="../assets/js/ace/elements.aside.js"></script>
+<script type="text/javascript" src="../assets/js/ace/ace.js"></script>
+<script type="text/javascript" src="../assets/js/ace/ace.ajax-content.js"></script>
+<script type="text/javascript" src="../assets/js/ace/ace.touch-drag.js"></script>
+<script type="text/javascript" src="../assets/js/ace/ace.sidebar.js"></script>
+<script type="text/javascript" src="../assets/js/ace/ace.sidebar-scroll-1.js"></script>
+<script type="text/javascript" src="../assets/js/ace/ace.submenu-hover.js"></script>
+<script type="text/javascript" src="../assets/js/ace/ace.widget-box.js"></script>
+<script type="text/javascript" src="../assets/js/ace/ace.settings.js"></script>
+<script type="text/javascript" src="../assets/js/ace/ace.settings-rtl.js"></script>
+<script type="text/javascript" src="../assets/js/ace/ace.settings-skin.js"></script>
+<script type="text/javascript" src="../assets/js/ace/ace.widget-on-reload.js"></script>
+<script type="text/javascript" src="../assets/js/ace/ace.searchbox-autocomplete.js"></script>
+<script type="text/javascript" src="../assets/js/jquery.gritter.js"></script>
+<script type="text/javascript" src="../js/plugins/jquery.ticker.min.js"></script>	<!-- inline scripts related to this page -->
+	<script type="text/javascript">
+
+        /added by Marcus
+        $('.ticker').ticker();
+
+			jQuery(function($) {
+				/datepicker
+			 var $sidebar = $('.sidebar').eq(0);
+			 if( !$sidebar.hasClass('h-sidebar') ) return;
+			
+			 $(document).on('settings.ace.top_menu' , function(ev, event_name, fixed) {
+				if( event_name !== 'sidebar_fixed' ) return;
+			
+				var sidebar = $sidebar.get(0);
+				var $window = $(window);
+			
+				/return if sidebar is not fixed or in mobile view mode
+				var sidebar_vars = $sidebar.ace_sidebar('vars');
+				if( !fixed || ( sidebar_vars['mobile_view'] || sidebar_vars['collapsible'] ) ) {
+					$sidebar.removeClass('lower-highlight');
+					/restore original, default marginTop
+					sidebar.style.marginTop = '';
+			
+					$window.off('scroll.ace.top_menu')
+					return;
+				}
+			
+			
+				 var done = false;
+				 $window.on('scroll.ace.top_menu', function(e) {
+			
+					var scroll = $window.scrollTop();
+					scroll = parseInt(scroll / 4);/move the menu up 1px for every 4px of document scrolling
+					if (scroll > 17) scroll = 17;
+			
+			
+					if (scroll > 16) {			
+						if(!done) {
+							$sidebar.addClass('lower-highlight');
+							done = true;
+						}
+					}
+					else {
+						if(done) {
+							$sidebar.removeClass('lower-highlight');
+							done = false;
+						}
+					}
+			
+					sidebar.style['marginTop'] = (17-scroll)+'px';
+				 }).triggerHandler('scroll.ace.top_menu');
+			
+			 }).triggerHandler('settings.ace.top_menu', ['sidebar_fixed' , $sidebar.hasClass('sidebar-fixed')]);
+			
+			 $(window).on('resize.ace.top_menu', function() {
+				$(document).triggerHandler('settings.ace.top_menu', ['sidebar_fixed' , $sidebar.hasClass('sidebar-fixed')]);
+			 });
+			
+			});
+		</script>
+</body>
+</html>

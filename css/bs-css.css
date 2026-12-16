@@ -1,0 +1,301 @@
+                      /*style de la vue " FAQ " */
+.clearfix:before,
+.clearfix:after,
+.dl-horizontal dd:before,
+.dl-horizontal dd:after,
+.container:before,
+.container:after,
+.container-fluid:before,
+.container-fluid:after,
+.row:before,
+.row:after,
+.form-horizontal .form-group:before,
+.form-horizontal .form-group:after,
+.btn-toolbar:before,
+.btn-toolbar:after,
+.btn-group-vertical > .btn-group:before,
+.btn-group-vertical > .btn-group:after,
+.nav:before,
+.nav:after,
+.navbar:before,
+.navbar:after,
+.navbar-header:before,
+.navbar-header:after,
+.navbar-collapse:before,
+.navbar-collapse:after,
+.pager:before,
+.pager:after,
+.panel-body:before,
+.panel-body:after,
+.modal-footer:before,
+.modal-footer:after {
+    content: " ";
+    display: table;
+}
+.clearfix:after,
+.dl-horizontal dd:after,
+.container:after,
+.container-fluid:after,
+.row:after,
+.form-horizontal .form-group:after,
+.btn-toolbar:after,
+.btn-group-vertical > .btn-group:after,
+.nav:after,
+.navbar:after,
+.navbar-header:after,
+.navbar-collapse:after,
+.pager:after,
+.panel-body:after,
+.modal-footer:after {
+    clear: both;
+}
+
+.page-header {
+    padding-bottom: 9px;
+    margin: 40px 0 20px;
+    border-bottom: 1px solid #eeeeee;
+}
+/* body {
+    font-family: "Roboto",Helvetica,Arial,sans-serif;
+    color: #404040;
+}*/
+.page-header {
+    margin: 0 0 12px;
+    border-bottom: 1px dotted #e2e2e2;
+    padding-bottom: 16px;
+    padding-top: 7px;
+}
+
+.no-border {
+    border-width: 0;
+}
+
+.blue {
+    color: #478fca !important;
+}
+h1, h2, h3, h4, h5, h6 {
+    font-weight: normal;
+    letter-spacing: 1.3px;
+}
+h4 {
+    font-size: 18px;
+    font-weight: normal;
+    font-family: "Open Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+h4, .h4 {
+    font-size: 18px;
+}
+.accordion-style2.panel-group .panel-heading .accordion-toggle.collapsed {
+    background-color: #F3F3F3;
+    color: #606060;
+    border-width: 0 0 0 1px;
+    border-color: #D9D9D9;
+}
+.accordion-style1.panel-group .panel-heading .accordion-toggle.collapsed {
+    color: #ffffff;
+    font-weight: normal;
+    font-weight: bold;
+    background-color: #00a141;
+    border-radius: 7px;
+}
+.accordion-style2.panel-group .panel-heading .accordion-toggle {
+    background-color: #EDF3F7;
+    border: 2px solid #6EAED1;
+    border-top-color: rgb(110, 174, 209);
+    border-top-width: 2px;
+    border-right-color: rgb(110, 174, 209);
+    border-right-width: 2px;
+    border-bottom-color: rgb(110, 174, 209);
+    border-bottom-width: 2px;
+    border-left-color: rgb(110, 174, 209);
+    border-left-width: 2px;
+    border-width: 0 0 0 2px;
+}
+.accordion-style1.panel-group .panel-heading .accordion-toggle {
+    color: #4c8fbd;
+    background-color: #eef4f9;
+    position: relative;
+    font-weight: bold;
+    font-size: 16px;
+    line-height: 1;
+    padding: 10px;
+    display: block;
+}
+a {
+    color: #337ab7;
+    text-decoration: none;
+}
+a {
+    background-color: transparent;
+}
+
+.accordion-style1.panel-group .panel-heading {
+    padding: 0;
+}
+.panel-default > .panel-heading {
+    color: #333333;
+    background-color: #f5f5f5;
+    border-color: #dddddd;
+}
+.panel-group .panel-heading {
+    border-bottom: 0;
+    border-bottom-color: currentcolor;
+}
+.panel-heading {
+    padding: 10px 15px;
+    border-bottom: 1px solid transparent;
+    border-top-right-radius: 3px;
+    border-top-left-radius: 3px;
+}
+.accordion-style2.panel-group .panel {
+    border-width: 0;
+}
+.accordion-style1.panel-group .panel {
+    border-radius: 0;
+    border-color: #cdd8e3;
+    background-color: #FFF;
+    box-shadow: none;
+    margin-top: 5px;
+}
+.panel-group .panel {
+    margin-bottom: 0;
+    border-radius: 4px;
+    color: #333333;
+}
+.panel-default {
+    border-color: #dddddd;
+}
+
+.accordion-style1.panel-group .panel .collapse {
+    background-color: #FFF;
+}
+
+.panel {
+    margin-bottom: 20px;
+    background-color: #ffffff;
+    border: 1px solid transparent;
+    border-top-color: transparent;
+    border-top-width: 1px;
+    border-right-color: transparent;
+    border-right-width: 1px;
+    border-bottom-color: transparent;
+    border-bottom-width: 1px;
+    border-left-color: transparent;
+    border-left-width: 1px;
+    border-radius: 4px;
+    -webkit-box-shadow: 0 1px 1px rgba(0, 0, 0, 0.05);
+    box-shadow: 0 1px 1px rgba(0, 0, 0, 0.05);
+}
+
+.accordion-style1.panel-group .panel-heading .accordion-toggle > .ace-icon:first-child {
+    width: 16px;
+}
+.fa.pull-right {
+    margin-left: .3em;
+}
+.ace-icon {
+    text-align: center;
+}
+.pull-right {
+    float: right;
+}
+.fa {
+    display: inline-block;
+    font: normal normal normal 14px/1 FontAwesome;
+    font-size: 14px;
+    font-size: inherit;
+    text-rendering: auto;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+.pull-right {
+    float: right !important;
+}
+
+
+.panel-group {
+    margin-bottom: 20px;
+}
+h4, .h4, h5, .h5, h6, .h6 {
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+h1, h2, h3, h4, h5, h6, .h1, .h2, .h3, .h4, .h5, .h6 {
+    font-family: inherit;
+    font-weight: 500;
+    line-height: 1.1;
+    color: inherit;
+}
+.fa-check::before {
+    content: "\f00c";
+}
+
+.space-8 {
+    max-height: 1px;
+    min-height: 1px;
+    overflow: hidden;
+    margin: 12px 0;
+    margin: 8px 0 7px;
+}
+.fa-check::before {
+    content: "\f00c";
+}
+
+* {
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    box-sizing: border-box;
+}
+
+.row {
+    margin-left: -12px;
+    margin-right: -12px;
+}
+.tab-content.no-border.padding-24 {
+    padding: 0px;
+}
+
+.tab-content.no-border {
+    border: none;
+    padding: 12px;
+}
+.tab-content {
+    border: 1px solid #c5d0dc;
+    padding: 16px 12px;
+    position: relative;
+}
+.tab-content.padding-24 {
+    padding: 24px 18px;
+}
+
+.col-xs-1, .col-sm-1, .col-md-1, .col-lg-1, .col-xs-2, .col-sm-2, .col-md-2, .col-lg-2, .col-xs-3, .col-sm-3, .col-md-3, .col-lg-3, .col-xs-4, .col-sm-4, .col-md-4, .col-lg-4, .col-xs-5, .col-sm-5, .col-md-5, .col-lg-5, .col-xs-6, .col-sm-6, .col-md-6, .col-lg-6, .col-xs-7, .col-sm-7, .col-md-7, .col-lg-7, .col-xs-8, .col-sm-8, .col-md-8, .col-lg-8, .col-xs-9, .col-sm-9, .col-md-9, .col-lg-9, .col-xs-10, .col-sm-10, .col-md-10, .col-lg-10, .col-xs-11, .col-sm-11, .col-md-11, .col-lg-11, .col-xs-12, .col-sm-12, .col-md-12, .col-lg-12 {
+    position: relative;
+    min-height: 1px;
+    padding-left: 12px;
+    padding-right: 12px;
+}
+.col-xs-12 {
+    width: 100%;
+}
+.col-xs-1, .col-xs-2, .col-xs-3, .col-xs-4, .col-xs-5, .col-xs-6, .col-xs-7, .col-xs-8, .col-xs-9, .col-xs-10, .col-xs-11, .col-xs-12 {
+    float: left;
+}
+.page-header h1 {
+    padding: 0;
+    margin: 0 8px;
+    font-size: 24px;
+    font-weight: lighter;
+    color: #2679b5;
+}
+.page-header h1 small {
+    margin: 0 6px;
+    font-size: 14px;
+    font-weight: normal;
+    color: #8089a0;
+}
+
+.container-fluid{
+    color:#212529;
+}
+/* Sous Menu Admin  */
+

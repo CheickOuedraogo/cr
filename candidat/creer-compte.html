@@ -1,0 +1,338 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"><html lang="fr">
+<head>
+<link rel="stylesheet" href="../assets/css/jquery-ui.css" type="text/css" media="screen" />
+
+<script type="text/javascript" src="../js/jquery/js/jquery-3.3.1.min.js"></script>
+<script type="text/javascript" src="../assets/js/jquery-ui.js"></script>
+
+<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
+<meta charset="utf-8" />
+<title>CAMPUSFASO</title>
+
+<meta name="description" content="top menu &amp; navigation" />
+<meta name="viewport"
+	content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
+
+<!-- bootstrap & fontawesome -->
+
+<!-- page specific plugin styles -->
+<!-- text fonts -->
+<!-- ace styles -->
+<!--[if lte IE 9]>
+	<![endif]-->
+
+<!--[if lte IE 9]>
+  <![endif]-->
+<!-- inline styles related to this page -->
+
+<!-- Style personnalisé de CampusFaso -->
+
+<!-- ace settings handler -->
+<!-- HTML5shiv and Respond.js for IE8 to support HTML5 elements and media queries -->
+
+
+<!--[if lte IE 8]>
+
+<![endif]-->
+
+    <!-- favicon -->
+    <link rel="shortcut icon" href="../images/favicon.png" type="image/x-icon">
+
+<link href="../css/bootstrap.min.css" media="screen" rel="stylesheet" type="text/css" />
+<link href="../assets/css/font-awesome.css" media="screen" rel="stylesheet" type="text/css" />
+<link href="../css/intlTelInput.css" media="screen" rel="stylesheet" type="text/css" />
+<link href="../assets/css/jquery-ui.custom.css" media="screen" rel="stylesheet" type="text/css" />
+<link href="../assets/css/chosen.css" media="screen" rel="stylesheet" type="text/css" />
+<link href="../assets/css/datepicker.css" media="screen" rel="stylesheet" type="text/css" />
+<link href="../assets/css/bootstrap-timepicker.css" media="screen" rel="stylesheet" type="text/css" />
+<link href="../assets/css/daterangepicker.css" media="screen" rel="stylesheet" type="text/css" />
+<link href="../assets/css/bootstrap-datetimepicker.css" media="screen" rel="stylesheet" type="text/css" />
+<link href="../assets/css/colorpicker.css" media="screen" rel="stylesheet" type="text/css" />
+<link href="../assets/css/jquery.gritter.css" media="screen" rel="stylesheet" type="text/css" />
+<link href="../src/css/intlTelInput.css" media="screen" rel="stylesheet" type="text/css" />
+<link href="../assets/css/ace-ie.css" media="screen" rel="stylesheet" type="text/css" />
+<link href="../css/style.css" media="screen" rel="stylesheet" type="text/css" />
+<script>
+		function guide(){
+			window.open("/candidat/guide", 'Guide','height=500px, width=700px, toolbar=no, menubar=no, scrollbars=yes, resizable=no, location=no, directories=no, status=no');
+		}
+
+       
+        var _paq = window._paq = window._paq || [];
+        /* tracker methods like "setCustomDimension" should be called before "trackPageView" */
+        _paq.push(['trackPageView']);
+        _paq.push(['enableLinkTracking']);
+        (function() {
+            var u="//analytics.campusfaso.bf/";
+            _paq.push(['setTrackerUrl', u+'matomo.php']);
+            _paq.push(['setSiteId', '1']);
+            var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];
+            g.async=true; g.src=u+'matomo.js'; s.parentNode.insertBefore(g,s);
+        })();
+ 		
+	</script>
+    <style>
+        .actif {
+            background-color:#ED1C24;
+            color:#ffffff;
+        }
+        li .liens:hover {
+            color:#fff;
+            background-color:#B4B4B4;
+        }
+        .nav-link {
+            color:#fff;
+            text-transform: uppercase;
+            font-size:12px;
+            font-weight:500;
+        }
+        .navbar-toggler{
+            background-color: #119f4a;
+            border :1px solid #fff;
+        }
+        .navbar-toggler-icon {
+            background-image: url("data:image/svg+xml,%3csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3e%3cpath stroke='rgba(255, 255, 255, 1)' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+        }
+    </style>
+</head>
+
+<body>
+<!-- header -->
+    <div class="container-fluid">
+        <div class="row ml-5">
+                <div class="span-12" class="logo">
+                    <a href="../index.html">
+                        <img src="../images/logo.png" alt="Campus Faso" height="90px">
+                    </a>
+                </div>
+        </div>
+    </div>
+<div class="container-fluid  bg-black">
+        <div class="row ml-5">
+            <nav class="navbar navbar-expand-lg p-0" id="">
+                <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarContent">
+                    <span class="navbar-toggler-icon "></span>
+                </button>
+                <div class="navbar-collapse collapse ml-5 mb-4 mb-lg-0 ml-lg-0" id="navbarContent">
+                    <ul class="navbar-nav">
+                        <li class="nav-item align-self-lg-center" id="acc">
+                            <a class="nav-link liens px-3 py-2" href="../">
+                                Accueil
+                            </a>
+                        </li>
+                        <li class="nav-item align-self-lg-center" id="mcpte">
+                            <a class="nav-link liens px-3 py-2" href="../dossier/gerer-dossier.html">
+                                 Mon compte
+                            </a>
+                        </li>
+                        <li class="nav-item align-self-lg-center" id="orientes">
+                            <a class="nav-link liens px-3 py-2" href="../formations/candidature.html">
+                                Orientés
+                            </a>
+                        </li>
+                        <li class="nav-item align-self-lg-center" id="modpaiement">
+                            <a class="nav-link liens px-3 py-2" href="../formations/paiement.html">
+                                Modalités de paiement
+                            </a>
+                        </li>
+                        <li class="nav-item align-self-lg-center" id="trouveformation">
+                            <a class="nav-link liens px-3 py-2" href="../formations/rechercher-formation.html">
+                                Trouver une formation
+                            </a>
+                        </li>
+                        <li class="nav-item align-self-lg-center" id="faq"><a class="nav-link liens px-3 py-2" href="../candidat/faq.html">FAQ</a></li>
+                        <li class="nav-item align-self-lg-center" class="hover"></li>
+                    </ul>
+                </div>
+            </nav>
+        </div>
+</div>
+ <div class="container">
+    <div style="margin-top: 10px;">
+            </div>
+</div>
+<!-- CONTENU -->
+
+<div class="section footer">
+    <div class="section-inner clearfix">
+        <div class="row">
+            <div class="col-md-4 col-sm-6 box" >
+                <div class="footer-armoirie hidden-xs">
+                    <img style="" src="../images/burkinafaso.png" alt="burkina faso" height="70px" class="">
+                </div>
+                <div class="footer-ministere">
+                    <h4>Burkina Faso</h4>
+                    <p>Ministère de l'Enseignement Supérieur de la Recherche Scientifique et de l'Innovation</p>
+                </div>
+            </div> <!-- col-md-4 -->
+
+            <div class="col-md-3 box" >
+                <h4 class="footer-box-title">Informations légales</h4>
+                <ul class="no-padding">
+                    <li><a href="../candidat/mentions-legales.html" class="link-text">Mentions Légales</a></li>
+                    <li><a href="../candidat/confidentialite.html" class="link-text">Engagement de Confidentialité</a></li>
+                    <li><a href="../candidat/protection-donnees.html" class="link-text">Protection des donn&eacute;es &agrave; caract&egrave;re personnel</a></li>
+                    <li><a href="../candidat/faq.html" class="link-text">FAQ</a></li>
+                </ul>
+            </div>
+
+            <div class="col-md-2 box">
+                <h4 class="footer-box-title">Liens Utiles</h4>
+                <ul style="color:#fff;" class="no-padding">
+                    <li><a href="http://www.mesrsi.gov.bf" target="_blank" class="link-text">mesrsi.gov.bf</a></li>
+                    <li><a href="http://www.mena.gov.bf" target="_blank" class="link-text">mena.gouv.bf</a></li>
+                    <li><a href="http://www.ciospb.bf/" target="_blank" class="link-text">ciospb.bf</a></li>
+                    <li><a href="http://foner-bf.com" target="_blank" class="link-text">foner.bf</a></li>
+                </ul>
+            </div>
+
+            <div class="col-md-3 box" >
+                <h4 class="footer-box-title">Nous Contacter</h4>
+                <div class="small-text">
+                    <strong>Téléphone : </strong> <br>
+                    (+226)  07 38 69 69 / 52 36 69 71 / 80 00 13 80<br>
+                    <strong>Numéro Vert : </strong> <br>
+                     80 00 13 80<br>
+                    <span class="small" style="font-style: italic">Tous les jours ouvrables de 8h00 à 18h00</span>
+                    <br><br>
+                    <strong>Email : </strong> <br>
+                    <a href="#" class="link-text">orientation@campusfaso.bf</a> <br>
+                    <a href="#" class="link-text">campusfaso@gmail.com</a>
+                    <br><br>
+                    <ul class="footer-social list-inline link-text">
+                        <li><a href="#"><i class="fa fa-youtube-play" class="link-text"></i></a></li>
+                        <li><a href="#"><i class="fa fa-facebook-square" class="link-text"></i></a></li>
+                        <li><a href="#"><i class="fa fa-twitter" class="link-text"></i></a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="section sub-footer">
+    <div class="footer-inner">
+        © 2018-2019 - CampusFaso - Ministère de l'Enseignement Supérieur, de la Recherche Scientitifique et de l'Innovation
+    </div>
+</div>
+<!-- footer -->
+
+<script type="text/javascript">
+			if('ontouchstart' in document.documentElement) document.write("<script src='../assets/js/jquery.mobile.custom.js'>"+"<"+"/script>");
+		</script>
+		<!-- page specific plugin scripts -->
+						<!-- page specific plugin scripts -->
+										
+							
+
+	<!-- ace scripts -->
+																						    <!-- script perso ajouté par Marcus (newsticker) -->
+		<script type="text/javascript" src="../assets/js/ace-extra.js"></script>
+<script type="text/javascript" src="../build/css/intlTelInput.css"></script>
+<script type="text/javascript" src="../assets/js/bootstrap.min.js"></script>
+<script type="text/javascript" src="../assets/js/dataTables/jquery.dataTables.js"></script>
+<script type="text/javascript" src="../assets/js/dataTables/jquery.dataTables.bootstrap.js"></script>
+<script type="text/javascript" src="../assets/js/dataTables/extensions/TableTools/js/dataTables.tableTools.js"></script>
+<script type="text/javascript" src="../assets/js/dataTables/extensions/ColVis/js/dataTables.colVis.js"></script>
+<script type="text/javascript" src="../assets/js/bootstrap-multiselect.js"></script>
+<script type="text/javascript" src="../assets/js/fuelux/fuelux.wizard.js"></script>
+<script type="text/javascript" src="../assets/js/jquery.validate.js"></script>
+<script type="text/javascript" src="../assets/js/additional-methods.js"></script>
+<script type="text/javascript" src="../assets/js/bootbox.js"></script>
+<script type="text/javascript" src="../assets/js/jquery.maskedinput.js"></script>
+<script type="text/javascript" src="../assets/js/select2.js"></script>
+<script type="text/javascript" src="../assets/js/jquery.ui.touch-punch.js"></script>
+<script type="text/javascript" src="../assets/js/chosen.jquery.js"></script>
+<script type="text/javascript" src="../assets/js/fuelux/fuelux.spinner.js"></script>
+<script type="text/javascript" src="../assets/js/date-time/bootstrap-datepicker.js"></script>
+<script type="text/javascript" src="../assets/js/bootstrap-colorpicker.js"></script>
+<script type="text/javascript" src="../assets/js/jquery.knob.js"></script>
+<script type="text/javascript" src="../assets/js/jquery.autosize.js"></script>
+<script type="text/javascript" src="../assets/js/jquery.inputlimiter.1.3.1.js"></script>
+<script type="text/javascript" src="../assets/js/bootstrap-tag.js"></script>
+<script type="text/javascript" src="../assets/js/fuelux/fuelux.tree.js"></script>
+<script type="text/javascript" src="../assets/js/ace/elements.scroller.js"></script>
+<script type="text/javascript" src="../assets/js/ace/elements.colorpicker.js"></script>
+<script type="text/javascript" src="../assets/js/ace/elements.fileinput.js"></script>
+<script type="text/javascript" src="../assets/js/ace/elements.typeahead.js"></script>
+<script type="text/javascript" src="../assets/js/ace/elements.wysiwyg.js"></script>
+<script type="text/javascript" src="../assets/js/ace/elements.spinner.js"></script>
+<script type="text/javascript" src="../assets/js/ace/elements.treeview.js"></script>
+<script type="text/javascript" src="../assets/js/ace/elements.wizard.js"></script>
+<script type="text/javascript" src="../assets/js/ace/elements.aside.js"></script>
+<script type="text/javascript" src="../assets/js/ace/ace.js"></script>
+<script type="text/javascript" src="../assets/js/ace/ace.ajax-content.js"></script>
+<script type="text/javascript" src="../assets/js/ace/ace.touch-drag.js"></script>
+<script type="text/javascript" src="../assets/js/ace/ace.sidebar.js"></script>
+<script type="text/javascript" src="../assets/js/ace/ace.sidebar-scroll-1.js"></script>
+<script type="text/javascript" src="../assets/js/ace/ace.submenu-hover.js"></script>
+<script type="text/javascript" src="../assets/js/ace/ace.widget-box.js"></script>
+<script type="text/javascript" src="../assets/js/ace/ace.settings.js"></script>
+<script type="text/javascript" src="../assets/js/ace/ace.settings-rtl.js"></script>
+<script type="text/javascript" src="../assets/js/ace/ace.settings-skin.js"></script>
+<script type="text/javascript" src="../assets/js/ace/ace.widget-on-reload.js"></script>
+<script type="text/javascript" src="../assets/js/ace/ace.searchbox-autocomplete.js"></script>
+<script type="text/javascript" src="../assets/js/jquery.gritter.js"></script>
+<script type="text/javascript" src="../js/plugins/jquery.ticker.min.js"></script>	<!-- inline scripts related to this page -->
+	<script type="text/javascript">
+
+        //added by Marcus
+        $('.ticker').ticker();
+
+			jQuery(function($) {
+				//datepicker
+			 var $sidebar = $('.sidebar').eq(0);
+			 if( !$sidebar.hasClass('h-sidebar') ) return;
+			
+			 $(document).on('settings.ace.top_menu' , function(ev, event_name, fixed) {
+				if( event_name !== 'sidebar_fixed' ) return;
+			
+				var sidebar = $sidebar.get(0);
+				var $window = $(window);
+			
+				//return if sidebar is not fixed or in mobile view mode
+				var sidebar_vars = $sidebar.ace_sidebar('vars');
+				if( !fixed || ( sidebar_vars['mobile_view'] || sidebar_vars['collapsible'] ) ) {
+					$sidebar.removeClass('lower-highlight');
+					//restore original, default marginTop
+					sidebar.style.marginTop = '';
+			
+					$window.off('scroll.ace.top_menu')
+					return;
+				}
+			
+			
+				 var done = false;
+				 $window.on('scroll.ace.top_menu', function(e) {
+			
+					var scroll = $window.scrollTop();
+					scroll = parseInt(scroll / 4);//move the menu up 1px for every 4px of document scrolling
+					if (scroll > 17) scroll = 17;
+			
+			
+					if (scroll > 16) {			
+						if(!done) {
+							$sidebar.addClass('lower-highlight');
+							done = true;
+						}
+					}
+					else {
+						if(done) {
+							$sidebar.removeClass('lower-highlight');
+							done = false;
+						}
+					}
+			
+					sidebar.style['marginTop'] = (17-scroll)+'px';
+				 }).triggerHandler('scroll.ace.top_menu');
+			
+			 }).triggerHandler('settings.ace.top_menu', ['sidebar_fixed' , $sidebar.hasClass('sidebar-fixed')]);
+			
+			 $(window).on('resize.ace.top_menu', function() {
+				$(document).triggerHandler('settings.ace.top_menu', ['sidebar_fixed' , $sidebar.hasClass('sidebar-fixed')]);
+			 });
+			
+			});
+		</script>
+</body>
+</html>

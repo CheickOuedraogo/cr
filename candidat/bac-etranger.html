@@ -1,0 +1,2469 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"><html lang="fr">
+<head>
+<link rel="stylesheet" href="../assets/css/jquery-ui.css" type="text/css" media="screen" />
+
+<script type="text/javascript" src="../js/jquery/js/jquery-3.3.1.min.js"></script>
+<script type="text/javascript" src="../assets/js/jquery-ui.js"></script>
+
+<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
+<meta charset="utf-8" />
+<title>CAMPUSFASO</title>
+
+<meta name="description" content="top menu &amp; navigation" />
+<meta name="viewport"
+	content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
+
+<!-- bootstrap & fontawesome -->
+
+<!-- page specific plugin styles -->
+<!-- text fonts -->
+<!-- ace styles -->
+<!--[if lte IE 9]>
+	<![endif]-->
+
+<!--[if lte IE 9]>
+  <![endif]-->
+<!-- inline styles related to this page -->
+
+<!-- Style personnalisé de CampusFaso -->
+
+<!-- ace settings handler -->
+<!-- HTML5shiv and Respond.js for IE8 to support HTML5 elements and media queries -->
+
+
+<!--[if lte IE 8]>
+
+<![endif]-->
+
+    <!-- favicon -->
+    <link rel="shortcut icon" href="../images/favicon.png" type="image/x-icon">
+
+<link href="../css/refonteVue.css" media="screen" rel="stylesheet" type="text/css" />
+<link href="../css/bootstrap.min.css" media="screen" rel="stylesheet" type="text/css" />
+<link href="../assets/css/font-awesome.css" media="screen" rel="stylesheet" type="text/css" />
+<link href="../css/intlTelInput.css" media="screen" rel="stylesheet" type="text/css" />
+<link href="../assets/css/jquery-ui.custom.css" media="screen" rel="stylesheet" type="text/css" />
+<link href="../assets/css/chosen.css" media="screen" rel="stylesheet" type="text/css" />
+<link href="../assets/css/datepicker.css" media="screen" rel="stylesheet" type="text/css" />
+<link href="../assets/css/bootstrap-timepicker.css" media="screen" rel="stylesheet" type="text/css" />
+<link href="../assets/css/daterangepicker.css" media="screen" rel="stylesheet" type="text/css" />
+<link href="../assets/css/bootstrap-datetimepicker.css" media="screen" rel="stylesheet" type="text/css" />
+<link href="../assets/css/colorpicker.css" media="screen" rel="stylesheet" type="text/css" />
+<link href="../assets/css/jquery.gritter.css" media="screen" rel="stylesheet" type="text/css" />
+<link href="../src/css/intlTelInput.css" media="screen" rel="stylesheet" type="text/css" />
+<link href="../assets/css/ace-ie.css" media="screen" rel="stylesheet" type="text/css" />
+<link href="../css/style.css" media="screen" rel="stylesheet" type="text/css" />
+<script>
+		function guide(){
+			window.open("/candidat/guide", 'Guide','height=500px, width=700px, toolbar=no, menubar=no, scrollbars=yes, resizable=no, location=no, directories=no, status=no');
+		}
+        
+ 		
+	</script>
+    <style>
+        .ticker {
+            margin: 10px auto;
+            overflow: hidden;
+        }
+        .flash-info {
+            margin: 5px 0;
+            color: #ffffff;
+            height: 25px;
+        }
+        .ticker div {
+            display: inline-block;
+            word-wrap: break-word;
+            overflow-wrap: break-word;
+        }
+        .actif {
+            background-color:#ED1C24;
+            color:#ffffff;
+        }
+        li .liens:hover {
+            color:#fff;
+            background-color:#B4B4B4;
+        }
+        .nav-link {
+            color:#fff;
+            text-transform: uppercase;
+            font-size:12px;
+            font-weight:500;
+        }
+        .navbar-toggler{
+            background-color: #119f4a;
+            border :1px solid #fff;
+        }
+        .navbar-toggler-icon {
+            background-image: url("data:image/svg+xml,%3csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3e%3cpath stroke='rgba(255, 255, 255, 1)' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+        }
+    </style>
+</head>
+<body>
+<!-- header -->
+    <div class="container-fluid">
+        <div class="row ml-5">
+                <div class="span-12" class="logo">
+                    <a href="../index.html">
+                        <img src="../images/logo.png" alt="Campus Faso" height="90px">
+                    </a>
+                </div>
+        </div>
+    </div>
+<div class="container-fluid bg-red text-white">
+    
+        <div class="row">
+                <div class="col-md-12">
+                    <div class="flash-info ticker d-flex align-self-center ml-5" id="ticker">
+                        <strong>FLASH INFO :&nbsp;</strong>
+                        <ul>
+                            <li class="flash-info-li"><a href="#" class="text-white">Campagne 2025-2026: La 1<sup>ère</sup> session des demandes d’orientation dans les université publiques et privées se déroule du 28 juillet au 10 août 2025, les résultats sont prévus entre le 10 et le 13 septembre 2025, la session du paiement du 14 août au 21 septembre 2025.</a></li>
+                            <li class="flash-info-li"><a href="#" class="text-white">Campagne 2025-2026: La période de la deuxième session de demande d’orientation est fixée du 22 au 30 septembre 2025, les résultats seront disponibles entre le 20 et le 22 septembre 2025. La session de paiement est fixée du 02 au 04 octobre 2025.</a></li>
+                            <li class="flash-info-li"><a href="#" class="text-white">Campagne 2025-2026: Les demandes d'orientation des anciens bacheliers ( nationaux et de l'etrangers) antérieurs ou égal à 2023 se deroulent du 25 juin au 20 juillet 2025.</a></li>
+                            <li class="flash-info-li"><a href="#" class="text-white">Des réinscriptions actuellement en cours sur https://www.campusfaso.bf </a></li>
+                            <li class="flash-info-li"><a href="#" class="text-white">Suivez Campusfaso sur facebook à l'adresse https://facebook.com/campusfaso.</a></li>
+                        </ul>
+                    </div>
+                </div>
+        </div> <!-- flash info -->
+   
+</div>
+<div class="container-fluid  bg-black">
+        <div class="row ml-5">
+            <nav class="navbar navbar-expand-lg p-0" id="">
+                <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarContent">
+                    <span class="navbar-toggler-icon "></span>
+                </button>
+                <div class="navbar-collapse collapse ml-5 mb-4 mb-lg-0 ml-lg-0" id="navbarContent">
+                    <ul class="navbar-nav">
+                        <li class="nav-item align-self-lg-center" id="acc">
+                            <a class="nav-link liens px-3 py-2" href="../">
+                                Accueil
+                            </a>
+                        </li>
+                        <li class="nav-item align-self-lg-center" id="mcpte">
+                            <a class="nav-link liens px-3 py-2" href="../dossier/gerer-dossier.html">
+                                Mon compte
+                            </a>
+                        </li>
+                        <!--
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle liens px-3 py-2" href="#" role="button" data-toggle="dropdown" >
+                                Candidature
+                            </a>
+                            <div class="dropdown-menu" aria-labelledby="navbarDropdownMenuLink">
+                                <a class="dropdown-item" href="../dossier/gerer-dossier.html">Licence/Master</a>
+                                <a class="dropdown-item" href="../dossier/gerer-dossier.html">Doctorat</a>
+                            </div>
+                        </li>
+                        -->
+                        
+                                                    
+                                                        
+                            <li class="nav-item align-self-lg-center" id="candidature-master">
+                                <a class="nav-link liens px-3 py-2" href="../formations/candidature.html">
+                                    Candidature
+                                </a>
+                            </li>
+                                                
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle liens px-3 py-2" href="#" role="button" data-toggle="dropdown" >
+                                Orientations
+                            </a>
+                            <div class="dropdown-menu" aria-labelledby="navbarDropdownMenuLink">
+                                <a class="dropdown-item" href="../formations/candidature.html">Demandeurs</a>
+                                <a class="dropdown-item" href="../formations/candidature.html">Orientés</a>
+                            </div>
+                        </li>
+                        
+                        
+                        <li class="nav-item align-self-lg-center" id="modpaiement">
+                            <a class="nav-link liens px-3 py-2" href="../formations/paiement.html">
+                                Paiement
+                            </a>
+                        </li>
+                        <li class="nav-item align-self-lg-center" id="trouveformation">
+                            <a class="nav-link liens px-3 py-2" href="../formations/rechercher-formation.html">
+                                Trouver une filière
+                            </a>
+                        </li>
+                        <li class="nav-item align-self-lg-center" id="faq"><a class="nav-link liens px-3 py-2" href="../candidat/faq.html">FAQ</a></li>
+                        <li class="nav-item align-self-lg-center" class="hover"></li>
+                    </ul>
+                </div>
+            <nav>
+        </div>
+</div>
+ <div class="container">
+    <div style="margin-top: 10px;">
+            </div>
+</div>
+<!-- CONTENU -->
+<div class="container-fluid">
+    <div class="row mx-md-4 my-5" id="static_block">
+        <div class="col-md-12">
+            <div class="info-block border-grey">
+                <div class="info-block-inner">
+                    <h3>Formulaire de création de compte bac étranger</h3>
+
+                    <div class="alert alert-info">
+                        <div style="text-align: center;">
+                            <h6><i class="fa fa-exclamation-circle"></i> Informations</h6>
+                        </div>
+                        <strong style="color: red; font-size: 1.5em;">
+                            Ce formulaire est dédié aux titulaires d'un baccalauréat étranger
+                        </strong>
+                        <hr/>
+                        <strong style="color: green; font-size: 1.5em;">
+                            NB: Pour les titulaires du baccalauréat burkinabè, la candidature se fait depuis <a href="acceder-compte.html">la page de connexion</a> au niveau du bloc &lt;&lt; <a href="acceder-compte.html">Inscriptions bac burkinabè<a/> &gt;&gt; 
+                        </strong>
+                        
+                        <hr/>
+                        
+                        <span style="font-size: 1.5em;">
+                            Les champs pr&eacute;c&eacute;d&eacute;s de (<span style="color: red;">*</span>) sont obligatoires
+                            <br>
+                            <p>La taille maximum recommandée est de 1 Mo pour chaque fichier.</p>
+                        </span>
+                        
+                    </div>
+
+                    <form id="form-infos-etranger"
+                          enctype="multipart/form-data"
+                          name="identiteetranger"
+                          method="post"
+                          action="../candidat/bac-etranger.html">
+
+                                                <div class="error alert alert-danger hide">
+                            <span></span>
+                        </div>
+
+                        <div class="panel panel-colorful panel-grey">
+                            <div class="panel-heading">
+                                <div class="panel-title">Informations personnelles</div>
+                            </div> <!-- panel-heading -->
+                            <div class="panel-body">
+                                <div class="row">
+                                    <div class="col-md-6 col-xs-12">
+                                        <label for="" id="" class="form-inline"><span style="color: red;">*</span>Nom</label>
+                                        
+<input type="text" name="nom" id="nom" value="" class="form-control" />                                    </div>
+                                    <div class="col-md-6 col-xs-12">
+                                        <label for="" id="" class="form-inline"><span style="color: red;">*</span>Prénom(s)</label>
+                                        
+<input type="text" name="prenoms" id="prenoms" value="" class="form-control" />                                    </div>
+                                </div> <!-- row -->
+                                <div class="row">
+                                    <div class="col-md-6 col-xs-12">
+                                        <label for="" id="" class="form-inline">Nom de jeune fille </label>
+                                        
+<input type="text" name="nom_jeune_fille" id="nom_jeune_fille" value="" class="form-control" />                                    </div>
+                                    <div class="col-md-6 col-xs-12">
+                                        <label for="" id="" class="form-inline"><span style="color: red;">*</span>Sexe</label>
+                                        
+<select name="sexe" id="sexe" class="form-control">
+    <option value="" label="-- Sélectionnez --" selected="selected">-- Sélectionnez --</option>
+    <option value="1" label="Masculin">Masculin</option>
+    <option value="2" label="Féminin">Féminin</option>
+</select>                                    </div>
+                                </div> <!-- row -->
+                                <div class="row">
+                                    <div class="col-md-6 col-xs-12">
+                                        <label for="" id="" class="form-inline"><span style="color: red;">*</span>Date de naissance </label>
+                                    </div>
+                                </div> <!-- row -->
+                                <div class="row">
+                                        <div class="col-md-1 col-xs-3">
+<select name="jour_naissance" id="jour_naissance" class="form-control">
+    <option value="" label="Jour" selected="selected">Jour</option>
+    <option value="01" label="01">01</option>
+    <option value="02" label="02">02</option>
+    <option value="03" label="03">03</option>
+    <option value="04" label="04">04</option>
+    <option value="05" label="05">05</option>
+    <option value="06" label="06">06</option>
+    <option value="07" label="07">07</option>
+    <option value="08" label="08">08</option>
+    <option value="09" label="09">09</option>
+    <option value="10" label="10">10</option>
+    <option value="11" label="11">11</option>
+    <option value="12" label="12">12</option>
+    <option value="13" label="13">13</option>
+    <option value="14" label="14">14</option>
+    <option value="15" label="15">15</option>
+    <option value="16" label="16">16</option>
+    <option value="17" label="17">17</option>
+    <option value="18" label="18">18</option>
+    <option value="19" label="19">19</option>
+    <option value="20" label="20">20</option>
+    <option value="21" label="21">21</option>
+    <option value="22" label="22">22</option>
+    <option value="23" label="23">23</option>
+    <option value="24" label="24">24</option>
+    <option value="25" label="25">25</option>
+    <option value="26" label="26">26</option>
+    <option value="27" label="27">27</option>
+    <option value="28" label="28">28</option>
+    <option value="29" label="29">29</option>
+    <option value="30" label="30">30</option>
+    <option value="31" label="31">31</option>
+</select></div>
+                                        <div class="col-md-3 col-xs-4">
+<select name="mois_naissance" id="mois_naissance" class="form-control">
+    <option value="" label="Mois" selected="selected">Mois</option>
+    <option value="01" label="Janvier">Janvier</option>
+    <option value="02" label="Février">Février</option>
+    <option value="03" label="Mars">Mars</option>
+    <option value="04" label="Avril">Avril</option>
+    <option value="05" label="Mai">Mai</option>
+    <option value="06" label="Juin">Juin</option>
+    <option value="07" label="Juillet">Juillet</option>
+    <option value="08" label="Août">Août</option>
+    <option value="09" label="Septembre">Septembre</option>
+    <option value="10" label="Octobre">Octobre</option>
+    <option value="11" label="Novembre">Novembre</option>
+    <option value="12" label="Décembre">Décembre</option>
+</select></div>
+                                        <div class="col-md-2 col-xs-3">
+<select name="annee_naissance" id="annee_naissance" class="form-control">
+    <option value="" label="Année" selected="selected">Année</option>
+    <option value="2011" label="2011">2011</option>
+    <option value="2010" label="2010">2010</option>
+    <option value="2009" label="2009">2009</option>
+    <option value="2008" label="2008">2008</option>
+    <option value="2007" label="2007">2007</option>
+    <option value="2006" label="2006">2006</option>
+    <option value="2005" label="2005">2005</option>
+    <option value="2004" label="2004">2004</option>
+    <option value="2003" label="2003">2003</option>
+    <option value="2002" label="2002">2002</option>
+    <option value="2001" label="2001">2001</option>
+    <option value="2000" label="2000">2000</option>
+    <option value="1999" label="1999">1999</option>
+    <option value="1998" label="1998">1998</option>
+    <option value="1997" label="1997">1997</option>
+    <option value="1996" label="1996">1996</option>
+    <option value="1995" label="1995">1995</option>
+    <option value="1994" label="1994">1994</option>
+    <option value="1993" label="1993">1993</option>
+    <option value="1992" label="1992">1992</option>
+    <option value="1991" label="1991">1991</option>
+    <option value="1990" label="1990">1990</option>
+    <option value="1989" label="1989">1989</option>
+    <option value="1988" label="1988">1988</option>
+    <option value="1987" label="1987">1987</option>
+    <option value="1986" label="1986">1986</option>
+    <option value="1985" label="1985">1985</option>
+    <option value="1984" label="1984">1984</option>
+    <option value="1983" label="1983">1983</option>
+    <option value="1982" label="1982">1982</option>
+    <option value="1981" label="1981">1981</option>
+    <option value="1980" label="1980">1980</option>
+    <option value="1979" label="1979">1979</option>
+    <option value="1978" label="1978">1978</option>
+    <option value="1977" label="1977">1977</option>
+    <option value="1976" label="1976">1976</option>
+    <option value="1975" label="1975">1975</option>
+    <option value="1974" label="1974">1974</option>
+    <option value="1973" label="1973">1973</option>
+    <option value="1972" label="1972">1972</option>
+    <option value="1971" label="1971">1971</option>
+    <option value="1970" label="1970">1970</option>
+    <option value="1969" label="1969">1969</option>
+    <option value="1968" label="1968">1968</option>
+    <option value="1967" label="1967">1967</option>
+    <option value="1966" label="1966">1966</option>
+    <option value="1965" label="1965">1965</option>
+    <option value="1964" label="1964">1964</option>
+    <option value="1963" label="1963">1963</option>
+    <option value="1962" label="1962">1962</option>
+    <option value="1961" label="1961">1961</option>
+    <option value="1960" label="1960">1960</option>
+    <option value="1959" label="1959">1959</option>
+    <option value="1958" label="1958">1958</option>
+    <option value="1957" label="1957">1957</option>
+    <option value="1956" label="1956">1956</option>
+    <option value="1955" label="1955">1955</option>
+    <option value="1954" label="1954">1954</option>
+    <option value="1953" label="1953">1953</option>
+    <option value="1952" label="1952">1952</option>
+    <option value="1951" label="1951">1951</option>
+    <option value="1950" label="1950">1950</option>
+    <option value="1949" label="1949">1949</option>
+    <option value="1948" label="1948">1948</option>
+    <option value="1947" label="1947">1947</option>
+    <option value="1946" label="1946">1946</option>
+    <option value="1945" label="1945">1945</option>
+    <option value="1944" label="1944">1944</option>
+    <option value="1943" label="1943">1943</option>
+    <option value="1942" label="1942">1942</option>
+    <option value="1941" label="1941">1941</option>
+    <option value="1940" label="1940">1940</option>
+    <option value="1939" label="1939">1939</option>
+    <option value="1938" label="1938">1938</option>
+    <option value="1937" label="1937">1937</option>
+    <option value="1936" label="1936">1936</option>
+    <option value="1935" label="1935">1935</option>
+    <option value="1934" label="1934">1934</option>
+    <option value="1933" label="1933">1933</option>
+    <option value="1932" label="1932">1932</option>
+    <option value="1931" label="1931">1931</option>
+    <option value="1930" label="1930">1930</option>
+    <option value="1929" label="1929">1929</option>
+    <option value="1928" label="1928">1928</option>
+    <option value="1927" label="1927">1927</option>
+    <option value="1926" label="1926">1926</option>
+    <option value="1925" label="1925">1925</option>
+    <option value="1924" label="1924">1924</option>
+    <option value="1923" label="1923">1923</option>
+    <option value="1922" label="1922">1922</option>
+    <option value="1921" label="1921">1921</option>
+    <option value="1920" label="1920">1920</option>
+    <option value="1919" label="1919">1919</option>
+    <option value="1918" label="1918">1918</option>
+    <option value="1917" label="1917">1917</option>
+    <option value="1916" label="1916">1916</option>
+    <option value="1915" label="1915">1915</option>
+    <option value="1914" label="1914">1914</option>
+    <option value="1913" label="1913">1913</option>
+    <option value="1912" label="1912">1912</option>
+    <option value="1911" label="1911">1911</option>
+    <option value="1910" label="1910">1910</option>
+    <option value="1909" label="1909">1909</option>
+    <option value="1908" label="1908">1908</option>
+    <option value="1907" label="1907">1907</option>
+    <option value="1906" label="1906">1906</option>
+    <option value="1905" label="1905">1905</option>
+    <option value="1904" label="1904">1904</option>
+    <option value="1903" label="1903">1903</option>
+    <option value="1902" label="1902">1902</option>
+    <option value="1901" label="1901">1901</option>
+    <option value="1900" label="1900">1900</option>
+</select></div>
+                                </div> <!-- row -->
+                                <div class="row">
+                                    <div class="col-md-6 col-xs-12">
+                                        <label for="" id="" class="form-inline"><span style="color: red;">*</span>Lieu de
+                                            naissance </label>
+                                        
+<input type="text" name="lieu_naissance" id="lieu_naissance" value="" class="form-control" />                                    </div>
+                                    <div class="col-md-6 col-xs-12">
+                                        <label for="" id="" class="form-inline"><span style="color: red;">*</span>Pays de
+                                            naissance </label>
+                                        
+<select name="pays_naissance" id="pays_naissance" class="form-control">
+    <option value="" label="-- Sélectionnez --" selected="selected">-- Sélectionnez --</option>
+    <option value="3" label="Afghanistan">Afghanistan</option>
+    <option value="207" label="Afrique du Sud">Afrique du Sud</option>
+    <option value="4" label="Albanie">Albanie</option>
+    <option value="5" label="Algérie">Algérie</option>
+    <option value="84" label="Allemagne">Allemagne</option>
+    <option value="7" label="Andorre">Andorre</option>
+    <option value="8" label="Angola">Angola</option>
+    <option value="9" label="Anguilla">Anguilla</option>
+    <option value="10" label="Antarctique">Antarctique</option>
+    <option value="11" label="Antigua et Barbuda">Antigua et Barbuda</option>
+    <option value="1" label="Antilles néerlandaises">Antilles néerlandaises</option>
+    <option value="196" label="Arabie saoudite">Arabie saoudite</option>
+    <option value="12" label="Argentine">Argentine</option>
+    <option value="13" label="Arménie">Arménie</option>
+    <option value="14" label="Aruba">Aruba</option>
+    <option value="15" label="Australie">Australie</option>
+    <option value="16" label="Autriche">Autriche</option>
+    <option value="17" label="Azerbaïdjan">Azerbaïdjan</option>
+    <option value="18" label="Bahamas">Bahamas</option>
+    <option value="19" label="Bahreïn">Bahreïn</option>
+    <option value="20" label="Bangladesh">Bangladesh</option>
+    <option value="21" label="Barbade">Barbade</option>
+    <option value="170" label="Belau">Belau</option>
+    <option value="23" label="Belgique">Belgique</option>
+    <option value="24" label="Belize">Belize</option>
+    <option value="25" label="Bénin">Bénin</option>
+    <option value="26" label="Bermudes">Bermudes</option>
+    <option value="27" label="Bhoutan">Bhoutan</option>
+    <option value="22" label="Biélorussie">Biélorussie</option>
+    <option value="154" label="Birmanie">Birmanie</option>
+    <option value="28" label="Bolivie">Bolivie</option>
+    <option value="29" label="Bonaire">Bonaire</option>
+    <option value="30" label="Bosnie-Herzégovine">Bosnie-Herzégovine</option>
+    <option value="31" label="Botswana">Botswana</option>
+    <option value="33" label="Brésil">Brésil</option>
+    <option value="35" label="Brunei">Brunei</option>
+    <option value="36" label="Bulgarie">Bulgarie</option>
+    <option value="37" label="Burkina Faso">Burkina Faso</option>
+    <option value="38" label="Burundi">Burundi</option>
+    <option value="39" label="Cambodge">Cambodge</option>
+    <option value="40" label="Cameroun">Cameroun</option>
+    <option value="41" label="Canada">Canada</option>
+    <option value="42" label="Cap-Vert">Cap-Vert</option>
+    <option value="46" label="Chili">Chili</option>
+    <option value="47" label="Chine">Chine</option>
+    <option value="60" label="Chypre">Chypre</option>
+    <option value="50" label="Colombie">Colombie</option>
+    <option value="51" label="Comores">Comores</option>
+    <option value="52" label="Congo">Congo</option>
+    <option value="119" label="Corée du Nord">Corée du Nord</option>
+    <option value="120" label="Corée du Sud">Corée du Sud</option>
+    <option value="55" label="Costa Rica">Costa Rica</option>
+    <option value="56" label="Côte d'Ivoire">Côte d'Ivoire</option>
+    <option value="57" label="Croatie">Croatie</option>
+    <option value="58" label="Cuba">Cuba</option>
+    <option value="62" label="Danemark">Danemark</option>
+    <option value="63" label="Djibouti">Djibouti</option>
+    <option value="64" label="Dominique">Dominique</option>
+    <option value="67" label="Égypte">Égypte</option>
+    <option value="235" label="Émirats arabes unis">Émirats arabes unis</option>
+    <option value="66" label="Équateur">Équateur</option>
+    <option value="70" label="Érythrée">Érythrée</option>
+    <option value="210" label="Espagne">Espagne</option>
+    <option value="71" label="Estonie">Estonie</option>
+    <option value="237" label="États-Unis">États-Unis</option>
+    <option value="72" label="Éthiopie">Éthiopie</option>
+    <option value="133" label="ex-République yougoslave de Macédoine">ex-République yougoslave de Macédoine</option>
+    <option value="76" label="Finlande">Finlande</option>
+    <option value="77" label="France">France</option>
+    <option value="81" label="Gabon">Gabon</option>
+    <option value="82" label="Gambie">Gambie</option>
+    <option value="83" label="Géorgie">Géorgie</option>
+    <option value="85" label="Ghana">Ghana</option>
+    <option value="86" label="Gibraltar">Gibraltar</option>
+    <option value="87" label="Grèce">Grèce</option>
+    <option value="89" label="Grenade">Grenade</option>
+    <option value="88" label="Groenland">Groenland</option>
+    <option value="90" label="Guadeloupe">Guadeloupe</option>
+    <option value="91" label="Guam">Guam</option>
+    <option value="92" label="Guatemala">Guatemala</option>
+    <option value="94" label="Guinée">Guinée</option>
+    <option value="95" label="Guinée Bissau">Guinée Bissau</option>
+    <option value="69" label="Guinée équatoriale">Guinée équatoriale</option>
+    <option value="96" label="Guyana">Guyana</option>
+    <option value="78" label="Guyane française">Guyane française</option>
+    <option value="97" label="Haïti">Haïti</option>
+    <option value="100" label="Honduras">Honduras</option>
+    <option value="101" label="Hong Kong">Hong Kong</option>
+    <option value="102" label="Hongrie">Hongrie</option>
+    <option value="32" label="Ile Bouvet">Ile Bouvet</option>
+    <option value="48" label="Ile Christmas">Ile Christmas</option>
+    <option value="165" label="Ile Norfolk">Ile Norfolk</option>
+    <option value="43" label="Iles Cayman">Iles Cayman</option>
+    <option value="54" label="Iles Cook">Iles Cook</option>
+    <option value="49" label="Iles des Cocos (Keeling)">Iles des Cocos (Keeling)</option>
+    <option value="73" label="Iles Falkland">Iles Falkland</option>
+    <option value="74" label="Iles Féroé">Iles Féroé</option>
+    <option value="75" label="Iles Fidji">Iles Fidji</option>
+    <option value="208" label="Iles Géorgie du Sud et Sandwich du Sud">Iles Géorgie du Sud et Sandwich du Sud</option>
+    <option value="98" label="Iles Heard et McDonald">Iles Heard et McDonald</option>
+    <option value="140" label="Iles Marshall">Iles Marshall</option>
+    <option value="238" label="Iles mineures éloignées des États-Unis">Iles mineures éloignées des États-Unis</option>
+    <option value="177" label="Iles Pitcairn">Iles Pitcairn</option>
+    <option value="205" label="Iles Salomon">Iles Salomon</option>
+    <option value="214" label="Iles Svalbard et Jan Mayen">Iles Svalbard et Jan Mayen</option>
+    <option value="231" label="Iles Turks-et-Caicos">Iles Turks-et-Caicos</option>
+    <option value="245" label="Iles Vierges américaines">Iles Vierges américaines</option>
+    <option value="244" label="Iles Vierges britanniques">Iles Vierges britanniques</option>
+    <option value="104" label="Inde">Inde</option>
+    <option value="105" label="Indonésie">Indonésie</option>
+    <option value="106" label="Iran">Iran</option>
+    <option value="107" label="Iraq">Iraq</option>
+    <option value="108" label="Irlande">Irlande</option>
+    <option value="103" label="Islande">Islande</option>
+    <option value="110" label="Israël">Israël</option>
+    <option value="111" label="Italie">Italie</option>
+    <option value="112" label="Jamaïque">Jamaïque</option>
+    <option value="113" label="Japon">Japon</option>
+    <option value="115" label="Jordanie">Jordanie</option>
+    <option value="116" label="Kazakhstan">Kazakhstan</option>
+    <option value="117" label="Kenya">Kenya</option>
+    <option value="122" label="Kirghizistan">Kirghizistan</option>
+    <option value="118" label="Kiribati">Kiribati</option>
+    <option value="121" label="Koweït">Koweït</option>
+    <option value="123" label="Laos">Laos</option>
+    <option value="126" label="Lesotho">Lesotho</option>
+    <option value="124" label="Lettonie">Lettonie</option>
+    <option value="125" label="Liban">Liban</option>
+    <option value="127" label="Liberia">Liberia</option>
+    <option value="128" label="Libye">Libye</option>
+    <option value="129" label="Liechtenstein">Liechtenstein</option>
+    <option value="130" label="Lituanie">Lituanie</option>
+    <option value="131" label="Luxembourg">Luxembourg</option>
+    <option value="132" label="Macao">Macao</option>
+    <option value="134" label="Madagascar">Madagascar</option>
+    <option value="136" label="Malaisie">Malaisie</option>
+    <option value="135" label="Malawi">Malawi</option>
+    <option value="137" label="Maldives">Maldives</option>
+    <option value="138" label="Mali">Mali</option>
+    <option value="139" label="Malte">Malte</option>
+    <option value="166" label="Mariannes du Nord">Mariannes du Nord</option>
+    <option value="152" label="Maroc">Maroc</option>
+    <option value="141" label="Martinique">Martinique</option>
+    <option value="143" label="Maurice">Maurice</option>
+    <option value="142" label="Mauritanie">Mauritanie</option>
+    <option value="144" label="Mayotte">Mayotte</option>
+    <option value="145" label="Mexique">Mexique</option>
+    <option value="146" label="Micronésie">Micronésie</option>
+    <option value="147" label="Moldavie">Moldavie</option>
+    <option value="148" label="Monaco">Monaco</option>
+    <option value="149" label="Mongolie">Mongolie</option>
+    <option value="151" label="Montserrat">Montserrat</option>
+    <option value="153" label="Mozambique">Mozambique</option>
+    <option value="155" label="Namibie">Namibie</option>
+    <option value="156" label="Nauru">Nauru</option>
+    <option value="157" label="Népal">Népal</option>
+    <option value="161" label="Nicaragua">Nicaragua</option>
+    <option value="162" label="Niger">Niger</option>
+    <option value="163" label="Nigeria">Nigeria</option>
+    <option value="164" label="Nioué">Nioué</option>
+    <option value="167" label="Norvège">Norvège</option>
+    <option value="159" label="Nouvelle-Calédonie">Nouvelle-Calédonie</option>
+    <option value="160" label="Nouvelle-Zélande">Nouvelle-Zélande</option>
+    <option value="168" label="Oman">Oman</option>
+    <option value="233" label="Ouganda">Ouganda</option>
+    <option value="240" label="Ouzbékistan">Ouzbékistan</option>
+    <option value="169" label="Pakistan">Pakistan</option>
+    <option value="172" label="Panama">Panama</option>
+    <option value="173" label="Papouasie-Nouvelle-Guinée">Papouasie-Nouvelle-Guinée</option>
+    <option value="174" label="Paraguay">Paraguay</option>
+    <option value="158" label="Pays-Bas">Pays-Bas</option>
+    <option value="175" label="Pérou">Pérou</option>
+    <option value="176" label="Philippines">Philippines</option>
+    <option value="178" label="Pologne">Pologne</option>
+    <option value="79" label="Polynésie française">Polynésie française</option>
+    <option value="180" label="Porto Rico">Porto Rico</option>
+    <option value="179" label="Portugal">Portugal</option>
+    <option value="181" label="Qatar">Qatar</option>
+    <option value="44" label="République centrafricaine">République centrafricaine</option>
+    <option value="53" label="République démocratique du Congo">République démocratique du Congo</option>
+    <option value="65" label="République dominicaine">République dominicaine</option>
+    <option value="61" label="République tchèque">République tchèque</option>
+    <option value="182" label="Réunion">Réunion</option>
+    <option value="183" label="Roumanie">Roumanie</option>
+    <option value="236" label="Royaume-Uni">Royaume-Uni</option>
+    <option value="184" label="Russie">Russie</option>
+    <option value="185" label="Rwanda">Rwanda</option>
+    <option value="247" label="Sahara occidental">Sahara occidental</option>
+    <option value="188" label="Saint-Christophe-et-Niévès">Saint-Christophe-et-Niévès</option>
+    <option value="194" label="Saint-Marin">Saint-Marin</option>
+    <option value="191" label="Saint-Pierre-et-Miquelon">Saint-Pierre-et-Miquelon</option>
+    <option value="99" label="Saint-Siège ">Saint-Siège </option>
+    <option value="192" label="Saint-Vincent-et-les-Grenadines">Saint-Vincent-et-les-Grenadines</option>
+    <option value="187" label="Sainte-Hélène">Sainte-Hélène</option>
+    <option value="189" label="Sainte-Lucie">Sainte-Lucie</option>
+    <option value="68" label="Salvador">Salvador</option>
+    <option value="193" label="Samoa">Samoa</option>
+    <option value="6" label="Samoa américaines">Samoa américaines</option>
+    <option value="195" label="Sao Tomé-et-Principe">Sao Tomé-et-Principe</option>
+    <option value="197" label="Sénégal">Sénégal</option>
+    <option value="199" label="Seychelles">Seychelles</option>
+    <option value="200" label="Sierra Leone">Sierra Leone</option>
+    <option value="201" label="Singapour">Singapour</option>
+    <option value="203" label="Slovaquie">Slovaquie</option>
+    <option value="204" label="Slovénie">Slovénie</option>
+    <option value="206" label="Somalie">Somalie</option>
+    <option value="212" label="Soudan">Soudan</option>
+    <option value="211" label="Sri Lanka">Sri Lanka</option>
+    <option value="216" label="Suède">Suède</option>
+    <option value="217" label="Suisse">Suisse</option>
+    <option value="213" label="Suriname">Suriname</option>
+    <option value="215" label="Swaziland">Swaziland</option>
+    <option value="218" label="Syrie">Syrie</option>
+    <option value="220" label="Tadjikistan">Tadjikistan</option>
+    <option value="219" label="Taïwan">Taïwan</option>
+    <option value="221" label="Tanzanie">Tanzanie</option>
+    <option value="45" label="Tchad">Tchad</option>
+    <option value="80" label="Terres australes françaises">Terres australes françaises</option>
+    <option value="34" label="Territoire britannique de l'Océan Indien">Territoire britannique de l'Océan Indien</option>
+    <option value="222" label="Thaïlande">Thaïlande</option>
+    <option value="223" label="Timor Oriental">Timor Oriental</option>
+    <option value="224" label="Togo">Togo</option>
+    <option value="225" label="Tokélaou">Tokélaou</option>
+    <option value="226" label="Tonga">Tonga</option>
+    <option value="227" label="Trinité-et-Tobago">Trinité-et-Tobago</option>
+    <option value="228" label="Tunisie">Tunisie</option>
+    <option value="230" label="Turkménistan">Turkménistan</option>
+    <option value="229" label="Turquie">Turquie</option>
+    <option value="232" label="Tuvalu">Tuvalu</option>
+    <option value="234" label="Ukraine">Ukraine</option>
+    <option value="239" label="Uruguay">Uruguay</option>
+    <option value="241" label="Vanuatu">Vanuatu</option>
+    <option value="242" label="Venezuela">Venezuela</option>
+    <option value="243" label="VietNam">VietNam</option>
+    <option value="246" label="Wallis-et-Futuna">Wallis-et-Futuna</option>
+    <option value="248" label="Yémen">Yémen</option>
+    <option value="2" label="Yougoslavie">Yougoslavie</option>
+    <option value="249" label="Zambie">Zambie</option>
+    <option value="250" label="Zimbabwe">Zimbabwe</option>
+</select>                                    </div>
+                                </div> <!-- row -->
+                                <div class="row">
+                                    <div class="col-md-6 col-xs-12">
+                                        <label for="" id="" class="form-inline"><span style="color: red;">*</span>Nationalité</label>
+                                        
+<select name="nationalite" id="nationalite" class="form-control">
+    <option value="" label="-- Sélectionnez --" selected="selected">-- Sélectionnez --</option>
+    <option value="3" label="Afghanistan">Afghanistan</option>
+    <option value="207" label="Afrique du Sud">Afrique du Sud</option>
+    <option value="4" label="Albanie">Albanie</option>
+    <option value="5" label="Algérie">Algérie</option>
+    <option value="84" label="Allemagne">Allemagne</option>
+    <option value="7" label="Andorre">Andorre</option>
+    <option value="8" label="Angola">Angola</option>
+    <option value="9" label="Anguilla">Anguilla</option>
+    <option value="10" label="Antarctique">Antarctique</option>
+    <option value="11" label="Antigua et Barbuda">Antigua et Barbuda</option>
+    <option value="1" label="Antilles néerlandaises">Antilles néerlandaises</option>
+    <option value="196" label="Arabie saoudite">Arabie saoudite</option>
+    <option value="12" label="Argentine">Argentine</option>
+    <option value="13" label="Arménie">Arménie</option>
+    <option value="14" label="Aruba">Aruba</option>
+    <option value="15" label="Australie">Australie</option>
+    <option value="16" label="Autriche">Autriche</option>
+    <option value="17" label="Azerbaïdjan">Azerbaïdjan</option>
+    <option value="18" label="Bahamas">Bahamas</option>
+    <option value="19" label="Bahreïn">Bahreïn</option>
+    <option value="20" label="Bangladesh">Bangladesh</option>
+    <option value="21" label="Barbade">Barbade</option>
+    <option value="170" label="Belau">Belau</option>
+    <option value="23" label="Belgique">Belgique</option>
+    <option value="24" label="Belize">Belize</option>
+    <option value="25" label="Bénin">Bénin</option>
+    <option value="26" label="Bermudes">Bermudes</option>
+    <option value="27" label="Bhoutan">Bhoutan</option>
+    <option value="22" label="Biélorussie">Biélorussie</option>
+    <option value="154" label="Birmanie">Birmanie</option>
+    <option value="28" label="Bolivie">Bolivie</option>
+    <option value="29" label="Bonaire">Bonaire</option>
+    <option value="30" label="Bosnie-Herzégovine">Bosnie-Herzégovine</option>
+    <option value="31" label="Botswana">Botswana</option>
+    <option value="33" label="Brésil">Brésil</option>
+    <option value="35" label="Brunei">Brunei</option>
+    <option value="36" label="Bulgarie">Bulgarie</option>
+    <option value="37" label="Burkina Faso">Burkina Faso</option>
+    <option value="38" label="Burundi">Burundi</option>
+    <option value="39" label="Cambodge">Cambodge</option>
+    <option value="40" label="Cameroun">Cameroun</option>
+    <option value="41" label="Canada">Canada</option>
+    <option value="42" label="Cap-Vert">Cap-Vert</option>
+    <option value="46" label="Chili">Chili</option>
+    <option value="47" label="Chine">Chine</option>
+    <option value="60" label="Chypre">Chypre</option>
+    <option value="50" label="Colombie">Colombie</option>
+    <option value="51" label="Comores">Comores</option>
+    <option value="52" label="Congo">Congo</option>
+    <option value="119" label="Corée du Nord">Corée du Nord</option>
+    <option value="120" label="Corée du Sud">Corée du Sud</option>
+    <option value="55" label="Costa Rica">Costa Rica</option>
+    <option value="56" label="Côte d'Ivoire">Côte d'Ivoire</option>
+    <option value="57" label="Croatie">Croatie</option>
+    <option value="58" label="Cuba">Cuba</option>
+    <option value="62" label="Danemark">Danemark</option>
+    <option value="63" label="Djibouti">Djibouti</option>
+    <option value="64" label="Dominique">Dominique</option>
+    <option value="67" label="Égypte">Égypte</option>
+    <option value="235" label="Émirats arabes unis">Émirats arabes unis</option>
+    <option value="66" label="Équateur">Équateur</option>
+    <option value="70" label="Érythrée">Érythrée</option>
+    <option value="210" label="Espagne">Espagne</option>
+    <option value="71" label="Estonie">Estonie</option>
+    <option value="237" label="États-Unis">États-Unis</option>
+    <option value="72" label="Éthiopie">Éthiopie</option>
+    <option value="133" label="ex-République yougoslave de Macédoine">ex-République yougoslave de Macédoine</option>
+    <option value="76" label="Finlande">Finlande</option>
+    <option value="77" label="France">France</option>
+    <option value="81" label="Gabon">Gabon</option>
+    <option value="82" label="Gambie">Gambie</option>
+    <option value="83" label="Géorgie">Géorgie</option>
+    <option value="85" label="Ghana">Ghana</option>
+    <option value="86" label="Gibraltar">Gibraltar</option>
+    <option value="87" label="Grèce">Grèce</option>
+    <option value="89" label="Grenade">Grenade</option>
+    <option value="88" label="Groenland">Groenland</option>
+    <option value="90" label="Guadeloupe">Guadeloupe</option>
+    <option value="91" label="Guam">Guam</option>
+    <option value="92" label="Guatemala">Guatemala</option>
+    <option value="94" label="Guinée">Guinée</option>
+    <option value="95" label="Guinée Bissau">Guinée Bissau</option>
+    <option value="69" label="Guinée équatoriale">Guinée équatoriale</option>
+    <option value="96" label="Guyana">Guyana</option>
+    <option value="78" label="Guyane française">Guyane française</option>
+    <option value="97" label="Haïti">Haïti</option>
+    <option value="100" label="Honduras">Honduras</option>
+    <option value="101" label="Hong Kong">Hong Kong</option>
+    <option value="102" label="Hongrie">Hongrie</option>
+    <option value="32" label="Ile Bouvet">Ile Bouvet</option>
+    <option value="48" label="Ile Christmas">Ile Christmas</option>
+    <option value="165" label="Ile Norfolk">Ile Norfolk</option>
+    <option value="43" label="Iles Cayman">Iles Cayman</option>
+    <option value="54" label="Iles Cook">Iles Cook</option>
+    <option value="49" label="Iles des Cocos (Keeling)">Iles des Cocos (Keeling)</option>
+    <option value="73" label="Iles Falkland">Iles Falkland</option>
+    <option value="74" label="Iles Féroé">Iles Féroé</option>
+    <option value="75" label="Iles Fidji">Iles Fidji</option>
+    <option value="208" label="Iles Géorgie du Sud et Sandwich du Sud">Iles Géorgie du Sud et Sandwich du Sud</option>
+    <option value="98" label="Iles Heard et McDonald">Iles Heard et McDonald</option>
+    <option value="140" label="Iles Marshall">Iles Marshall</option>
+    <option value="238" label="Iles mineures éloignées des États-Unis">Iles mineures éloignées des États-Unis</option>
+    <option value="177" label="Iles Pitcairn">Iles Pitcairn</option>
+    <option value="205" label="Iles Salomon">Iles Salomon</option>
+    <option value="214" label="Iles Svalbard et Jan Mayen">Iles Svalbard et Jan Mayen</option>
+    <option value="231" label="Iles Turks-et-Caicos">Iles Turks-et-Caicos</option>
+    <option value="245" label="Iles Vierges américaines">Iles Vierges américaines</option>
+    <option value="244" label="Iles Vierges britanniques">Iles Vierges britanniques</option>
+    <option value="104" label="Inde">Inde</option>
+    <option value="105" label="Indonésie">Indonésie</option>
+    <option value="106" label="Iran">Iran</option>
+    <option value="107" label="Iraq">Iraq</option>
+    <option value="108" label="Irlande">Irlande</option>
+    <option value="103" label="Islande">Islande</option>
+    <option value="110" label="Israël">Israël</option>
+    <option value="111" label="Italie">Italie</option>
+    <option value="112" label="Jamaïque">Jamaïque</option>
+    <option value="113" label="Japon">Japon</option>
+    <option value="115" label="Jordanie">Jordanie</option>
+    <option value="116" label="Kazakhstan">Kazakhstan</option>
+    <option value="117" label="Kenya">Kenya</option>
+    <option value="122" label="Kirghizistan">Kirghizistan</option>
+    <option value="118" label="Kiribati">Kiribati</option>
+    <option value="121" label="Koweït">Koweït</option>
+    <option value="123" label="Laos">Laos</option>
+    <option value="126" label="Lesotho">Lesotho</option>
+    <option value="124" label="Lettonie">Lettonie</option>
+    <option value="125" label="Liban">Liban</option>
+    <option value="127" label="Liberia">Liberia</option>
+    <option value="128" label="Libye">Libye</option>
+    <option value="129" label="Liechtenstein">Liechtenstein</option>
+    <option value="130" label="Lituanie">Lituanie</option>
+    <option value="131" label="Luxembourg">Luxembourg</option>
+    <option value="132" label="Macao">Macao</option>
+    <option value="134" label="Madagascar">Madagascar</option>
+    <option value="136" label="Malaisie">Malaisie</option>
+    <option value="135" label="Malawi">Malawi</option>
+    <option value="137" label="Maldives">Maldives</option>
+    <option value="138" label="Mali">Mali</option>
+    <option value="139" label="Malte">Malte</option>
+    <option value="166" label="Mariannes du Nord">Mariannes du Nord</option>
+    <option value="152" label="Maroc">Maroc</option>
+    <option value="141" label="Martinique">Martinique</option>
+    <option value="143" label="Maurice">Maurice</option>
+    <option value="142" label="Mauritanie">Mauritanie</option>
+    <option value="144" label="Mayotte">Mayotte</option>
+    <option value="145" label="Mexique">Mexique</option>
+    <option value="146" label="Micronésie">Micronésie</option>
+    <option value="147" label="Moldavie">Moldavie</option>
+    <option value="148" label="Monaco">Monaco</option>
+    <option value="149" label="Mongolie">Mongolie</option>
+    <option value="151" label="Montserrat">Montserrat</option>
+    <option value="153" label="Mozambique">Mozambique</option>
+    <option value="155" label="Namibie">Namibie</option>
+    <option value="156" label="Nauru">Nauru</option>
+    <option value="157" label="Népal">Népal</option>
+    <option value="161" label="Nicaragua">Nicaragua</option>
+    <option value="162" label="Niger">Niger</option>
+    <option value="163" label="Nigeria">Nigeria</option>
+    <option value="164" label="Nioué">Nioué</option>
+    <option value="167" label="Norvège">Norvège</option>
+    <option value="159" label="Nouvelle-Calédonie">Nouvelle-Calédonie</option>
+    <option value="160" label="Nouvelle-Zélande">Nouvelle-Zélande</option>
+    <option value="168" label="Oman">Oman</option>
+    <option value="233" label="Ouganda">Ouganda</option>
+    <option value="240" label="Ouzbékistan">Ouzbékistan</option>
+    <option value="169" label="Pakistan">Pakistan</option>
+    <option value="172" label="Panama">Panama</option>
+    <option value="173" label="Papouasie-Nouvelle-Guinée">Papouasie-Nouvelle-Guinée</option>
+    <option value="174" label="Paraguay">Paraguay</option>
+    <option value="158" label="Pays-Bas">Pays-Bas</option>
+    <option value="175" label="Pérou">Pérou</option>
+    <option value="176" label="Philippines">Philippines</option>
+    <option value="178" label="Pologne">Pologne</option>
+    <option value="79" label="Polynésie française">Polynésie française</option>
+    <option value="180" label="Porto Rico">Porto Rico</option>
+    <option value="179" label="Portugal">Portugal</option>
+    <option value="181" label="Qatar">Qatar</option>
+    <option value="44" label="République centrafricaine">République centrafricaine</option>
+    <option value="53" label="République démocratique du Congo">République démocratique du Congo</option>
+    <option value="65" label="République dominicaine">République dominicaine</option>
+    <option value="61" label="République tchèque">République tchèque</option>
+    <option value="182" label="Réunion">Réunion</option>
+    <option value="183" label="Roumanie">Roumanie</option>
+    <option value="236" label="Royaume-Uni">Royaume-Uni</option>
+    <option value="184" label="Russie">Russie</option>
+    <option value="185" label="Rwanda">Rwanda</option>
+    <option value="247" label="Sahara occidental">Sahara occidental</option>
+    <option value="188" label="Saint-Christophe-et-Niévès">Saint-Christophe-et-Niévès</option>
+    <option value="194" label="Saint-Marin">Saint-Marin</option>
+    <option value="191" label="Saint-Pierre-et-Miquelon">Saint-Pierre-et-Miquelon</option>
+    <option value="99" label="Saint-Siège ">Saint-Siège </option>
+    <option value="192" label="Saint-Vincent-et-les-Grenadines">Saint-Vincent-et-les-Grenadines</option>
+    <option value="187" label="Sainte-Hélène">Sainte-Hélène</option>
+    <option value="189" label="Sainte-Lucie">Sainte-Lucie</option>
+    <option value="68" label="Salvador">Salvador</option>
+    <option value="193" label="Samoa">Samoa</option>
+    <option value="6" label="Samoa américaines">Samoa américaines</option>
+    <option value="195" label="Sao Tomé-et-Principe">Sao Tomé-et-Principe</option>
+    <option value="197" label="Sénégal">Sénégal</option>
+    <option value="199" label="Seychelles">Seychelles</option>
+    <option value="200" label="Sierra Leone">Sierra Leone</option>
+    <option value="201" label="Singapour">Singapour</option>
+    <option value="203" label="Slovaquie">Slovaquie</option>
+    <option value="204" label="Slovénie">Slovénie</option>
+    <option value="206" label="Somalie">Somalie</option>
+    <option value="212" label="Soudan">Soudan</option>
+    <option value="211" label="Sri Lanka">Sri Lanka</option>
+    <option value="216" label="Suède">Suède</option>
+    <option value="217" label="Suisse">Suisse</option>
+    <option value="213" label="Suriname">Suriname</option>
+    <option value="215" label="Swaziland">Swaziland</option>
+    <option value="218" label="Syrie">Syrie</option>
+    <option value="220" label="Tadjikistan">Tadjikistan</option>
+    <option value="219" label="Taïwan">Taïwan</option>
+    <option value="221" label="Tanzanie">Tanzanie</option>
+    <option value="45" label="Tchad">Tchad</option>
+    <option value="80" label="Terres australes françaises">Terres australes françaises</option>
+    <option value="34" label="Territoire britannique de l'Océan Indien">Territoire britannique de l'Océan Indien</option>
+    <option value="222" label="Thaïlande">Thaïlande</option>
+    <option value="223" label="Timor Oriental">Timor Oriental</option>
+    <option value="224" label="Togo">Togo</option>
+    <option value="225" label="Tokélaou">Tokélaou</option>
+    <option value="226" label="Tonga">Tonga</option>
+    <option value="227" label="Trinité-et-Tobago">Trinité-et-Tobago</option>
+    <option value="228" label="Tunisie">Tunisie</option>
+    <option value="230" label="Turkménistan">Turkménistan</option>
+    <option value="229" label="Turquie">Turquie</option>
+    <option value="232" label="Tuvalu">Tuvalu</option>
+    <option value="234" label="Ukraine">Ukraine</option>
+    <option value="239" label="Uruguay">Uruguay</option>
+    <option value="241" label="Vanuatu">Vanuatu</option>
+    <option value="242" label="Venezuela">Venezuela</option>
+    <option value="243" label="VietNam">VietNam</option>
+    <option value="246" label="Wallis-et-Futuna">Wallis-et-Futuna</option>
+    <option value="248" label="Yémen">Yémen</option>
+    <option value="2" label="Yougoslavie">Yougoslavie</option>
+    <option value="249" label="Zambie">Zambie</option>
+    <option value="250" label="Zimbabwe">Zimbabwe</option>
+</select>                                    </div>
+                                    <div class="col-md-6 col-xs-12">
+                                        <label for="" id="" class="form-inline"><span style="color: red;">*</span>Pi&egrave;ce
+                                            d’identification (Format PDF)</label>
+                                        <dt id="filePiece-label">&#160;</dt>
+<dd>
+<input type="hidden" name="MAX_FILE_SIZE" value="31457280" id="MAX_FILE_SIZE" />
+<input type="file" name="filePiece" id="filePiece" /></dd>                                    </div>
+                                </div> <!-- row -->
+                                <div class="row">
+                                    <div class="col-md-6 col-xs-12">
+                                        <label for="" id="" class="form-inline"><span style="color: red;">*</span>Type de pièce</label>
+                                        
+<select name="type_piece" id="type_piece" class="form-control">
+    <option value="" label="-- Sélectionnez --" selected="selected">-- Sélectionnez --</option>
+    <option value="1" label="CNI">CNI</option>
+    <option value="2" label="Passeport">Passeport</option>
+    <option value="3" label="Carte consulaire">Carte consulaire</option>
+    <option value="4" label="Carte scolaire">Carte scolaire</option>
+</select>                                    </div>
+                                    <div class="col-md-6 col-xs-12">
+                                        <label for="" id="" class="form-inline"><span style="color: red;">*</span>Numéro de pièce</label>
+                                        
+<input type="text" name="numero_piece" id="numero_piece" value="" class="form-control" />                                    </div>
+                                </div> <!-- row -->
+                            </div> <!-- panel-body -->
+                        </div> <!-- panel colorful -->
+
+                        <div class="panel panel-colorful panel-grey">
+                            <div class="panel-heading">
+                                <div class="panel-title">Cursus scolaire</div>
+                            </div> <!-- panel-heading -->
+                            <div class="panel-body">
+         
+                                <div class="row">
+                                    <div class="col-md-6 col-xs-12">
+                                        <label for="" id="" class="form-inline"><span style="color: red;">*</span>Pays du bac </label>
+                                        
+<select name="pays_bac" id="pays_bac" class="form-control">
+    <option value="" label="-- Sélectionnez --" selected="selected">-- Sélectionnez --</option>
+    <option value="3" label="Afghanistan">Afghanistan</option>
+    <option value="207" label="Afrique du Sud">Afrique du Sud</option>
+    <option value="4" label="Albanie">Albanie</option>
+    <option value="5" label="Algérie">Algérie</option>
+    <option value="84" label="Allemagne">Allemagne</option>
+    <option value="7" label="Andorre">Andorre</option>
+    <option value="8" label="Angola">Angola</option>
+    <option value="9" label="Anguilla">Anguilla</option>
+    <option value="10" label="Antarctique">Antarctique</option>
+    <option value="11" label="Antigua et Barbuda">Antigua et Barbuda</option>
+    <option value="1" label="Antilles néerlandaises">Antilles néerlandaises</option>
+    <option value="196" label="Arabie saoudite">Arabie saoudite</option>
+    <option value="12" label="Argentine">Argentine</option>
+    <option value="13" label="Arménie">Arménie</option>
+    <option value="14" label="Aruba">Aruba</option>
+    <option value="15" label="Australie">Australie</option>
+    <option value="16" label="Autriche">Autriche</option>
+    <option value="17" label="Azerbaïdjan">Azerbaïdjan</option>
+    <option value="18" label="Bahamas">Bahamas</option>
+    <option value="19" label="Bahreïn">Bahreïn</option>
+    <option value="20" label="Bangladesh">Bangladesh</option>
+    <option value="21" label="Barbade">Barbade</option>
+    <option value="170" label="Belau">Belau</option>
+    <option value="23" label="Belgique">Belgique</option>
+    <option value="24" label="Belize">Belize</option>
+    <option value="25" label="Bénin">Bénin</option>
+    <option value="26" label="Bermudes">Bermudes</option>
+    <option value="27" label="Bhoutan">Bhoutan</option>
+    <option value="22" label="Biélorussie">Biélorussie</option>
+    <option value="154" label="Birmanie">Birmanie</option>
+    <option value="28" label="Bolivie">Bolivie</option>
+    <option value="29" label="Bonaire">Bonaire</option>
+    <option value="30" label="Bosnie-Herzégovine">Bosnie-Herzégovine</option>
+    <option value="31" label="Botswana">Botswana</option>
+    <option value="33" label="Brésil">Brésil</option>
+    <option value="35" label="Brunei">Brunei</option>
+    <option value="36" label="Bulgarie">Bulgarie</option>
+    <option value="38" label="Burundi">Burundi</option>
+    <option value="39" label="Cambodge">Cambodge</option>
+    <option value="40" label="Cameroun">Cameroun</option>
+    <option value="41" label="Canada">Canada</option>
+    <option value="42" label="Cap-Vert">Cap-Vert</option>
+    <option value="46" label="Chili">Chili</option>
+    <option value="47" label="Chine">Chine</option>
+    <option value="60" label="Chypre">Chypre</option>
+    <option value="50" label="Colombie">Colombie</option>
+    <option value="51" label="Comores">Comores</option>
+    <option value="52" label="Congo">Congo</option>
+    <option value="119" label="Corée du Nord">Corée du Nord</option>
+    <option value="120" label="Corée du Sud">Corée du Sud</option>
+    <option value="55" label="Costa Rica">Costa Rica</option>
+    <option value="56" label="Côte d'Ivoire">Côte d'Ivoire</option>
+    <option value="57" label="Croatie">Croatie</option>
+    <option value="58" label="Cuba">Cuba</option>
+    <option value="62" label="Danemark">Danemark</option>
+    <option value="63" label="Djibouti">Djibouti</option>
+    <option value="64" label="Dominique">Dominique</option>
+    <option value="67" label="Égypte">Égypte</option>
+    <option value="235" label="Émirats arabes unis">Émirats arabes unis</option>
+    <option value="66" label="Équateur">Équateur</option>
+    <option value="70" label="Érythrée">Érythrée</option>
+    <option value="210" label="Espagne">Espagne</option>
+    <option value="71" label="Estonie">Estonie</option>
+    <option value="237" label="États-Unis">États-Unis</option>
+    <option value="72" label="Éthiopie">Éthiopie</option>
+    <option value="133" label="ex-République yougoslave de Macédoine">ex-République yougoslave de Macédoine</option>
+    <option value="76" label="Finlande">Finlande</option>
+    <option value="77" label="France">France</option>
+    <option value="81" label="Gabon">Gabon</option>
+    <option value="82" label="Gambie">Gambie</option>
+    <option value="83" label="Géorgie">Géorgie</option>
+    <option value="85" label="Ghana">Ghana</option>
+    <option value="86" label="Gibraltar">Gibraltar</option>
+    <option value="87" label="Grèce">Grèce</option>
+    <option value="89" label="Grenade">Grenade</option>
+    <option value="88" label="Groenland">Groenland</option>
+    <option value="90" label="Guadeloupe">Guadeloupe</option>
+    <option value="91" label="Guam">Guam</option>
+    <option value="92" label="Guatemala">Guatemala</option>
+    <option value="94" label="Guinée">Guinée</option>
+    <option value="95" label="Guinée Bissau">Guinée Bissau</option>
+    <option value="69" label="Guinée équatoriale">Guinée équatoriale</option>
+    <option value="96" label="Guyana">Guyana</option>
+    <option value="78" label="Guyane française">Guyane française</option>
+    <option value="97" label="Haïti">Haïti</option>
+    <option value="100" label="Honduras">Honduras</option>
+    <option value="101" label="Hong Kong">Hong Kong</option>
+    <option value="102" label="Hongrie">Hongrie</option>
+    <option value="32" label="Ile Bouvet">Ile Bouvet</option>
+    <option value="48" label="Ile Christmas">Ile Christmas</option>
+    <option value="165" label="Ile Norfolk">Ile Norfolk</option>
+    <option value="43" label="Iles Cayman">Iles Cayman</option>
+    <option value="54" label="Iles Cook">Iles Cook</option>
+    <option value="49" label="Iles des Cocos (Keeling)">Iles des Cocos (Keeling)</option>
+    <option value="73" label="Iles Falkland">Iles Falkland</option>
+    <option value="74" label="Iles Féroé">Iles Féroé</option>
+    <option value="75" label="Iles Fidji">Iles Fidji</option>
+    <option value="208" label="Iles Géorgie du Sud et Sandwich du Sud">Iles Géorgie du Sud et Sandwich du Sud</option>
+    <option value="98" label="Iles Heard et McDonald">Iles Heard et McDonald</option>
+    <option value="140" label="Iles Marshall">Iles Marshall</option>
+    <option value="238" label="Iles mineures éloignées des États-Unis">Iles mineures éloignées des États-Unis</option>
+    <option value="177" label="Iles Pitcairn">Iles Pitcairn</option>
+    <option value="205" label="Iles Salomon">Iles Salomon</option>
+    <option value="214" label="Iles Svalbard et Jan Mayen">Iles Svalbard et Jan Mayen</option>
+    <option value="231" label="Iles Turks-et-Caicos">Iles Turks-et-Caicos</option>
+    <option value="245" label="Iles Vierges américaines">Iles Vierges américaines</option>
+    <option value="244" label="Iles Vierges britanniques">Iles Vierges britanniques</option>
+    <option value="104" label="Inde">Inde</option>
+    <option value="105" label="Indonésie">Indonésie</option>
+    <option value="106" label="Iran">Iran</option>
+    <option value="107" label="Iraq">Iraq</option>
+    <option value="108" label="Irlande">Irlande</option>
+    <option value="103" label="Islande">Islande</option>
+    <option value="110" label="Israël">Israël</option>
+    <option value="111" label="Italie">Italie</option>
+    <option value="112" label="Jamaïque">Jamaïque</option>
+    <option value="113" label="Japon">Japon</option>
+    <option value="115" label="Jordanie">Jordanie</option>
+    <option value="116" label="Kazakhstan">Kazakhstan</option>
+    <option value="117" label="Kenya">Kenya</option>
+    <option value="122" label="Kirghizistan">Kirghizistan</option>
+    <option value="118" label="Kiribati">Kiribati</option>
+    <option value="121" label="Koweït">Koweït</option>
+    <option value="123" label="Laos">Laos</option>
+    <option value="126" label="Lesotho">Lesotho</option>
+    <option value="124" label="Lettonie">Lettonie</option>
+    <option value="125" label="Liban">Liban</option>
+    <option value="127" label="Liberia">Liberia</option>
+    <option value="128" label="Libye">Libye</option>
+    <option value="129" label="Liechtenstein">Liechtenstein</option>
+    <option value="130" label="Lituanie">Lituanie</option>
+    <option value="131" label="Luxembourg">Luxembourg</option>
+    <option value="132" label="Macao">Macao</option>
+    <option value="134" label="Madagascar">Madagascar</option>
+    <option value="136" label="Malaisie">Malaisie</option>
+    <option value="135" label="Malawi">Malawi</option>
+    <option value="137" label="Maldives">Maldives</option>
+    <option value="138" label="Mali">Mali</option>
+    <option value="139" label="Malte">Malte</option>
+    <option value="166" label="Mariannes du Nord">Mariannes du Nord</option>
+    <option value="152" label="Maroc">Maroc</option>
+    <option value="141" label="Martinique">Martinique</option>
+    <option value="143" label="Maurice">Maurice</option>
+    <option value="142" label="Mauritanie">Mauritanie</option>
+    <option value="144" label="Mayotte">Mayotte</option>
+    <option value="145" label="Mexique">Mexique</option>
+    <option value="146" label="Micronésie">Micronésie</option>
+    <option value="147" label="Moldavie">Moldavie</option>
+    <option value="148" label="Monaco">Monaco</option>
+    <option value="149" label="Mongolie">Mongolie</option>
+    <option value="151" label="Montserrat">Montserrat</option>
+    <option value="153" label="Mozambique">Mozambique</option>
+    <option value="155" label="Namibie">Namibie</option>
+    <option value="156" label="Nauru">Nauru</option>
+    <option value="157" label="Népal">Népal</option>
+    <option value="161" label="Nicaragua">Nicaragua</option>
+    <option value="162" label="Niger">Niger</option>
+    <option value="163" label="Nigeria">Nigeria</option>
+    <option value="164" label="Nioué">Nioué</option>
+    <option value="167" label="Norvège">Norvège</option>
+    <option value="159" label="Nouvelle-Calédonie">Nouvelle-Calédonie</option>
+    <option value="160" label="Nouvelle-Zélande">Nouvelle-Zélande</option>
+    <option value="168" label="Oman">Oman</option>
+    <option value="233" label="Ouganda">Ouganda</option>
+    <option value="240" label="Ouzbékistan">Ouzbékistan</option>
+    <option value="169" label="Pakistan">Pakistan</option>
+    <option value="172" label="Panama">Panama</option>
+    <option value="173" label="Papouasie-Nouvelle-Guinée">Papouasie-Nouvelle-Guinée</option>
+    <option value="174" label="Paraguay">Paraguay</option>
+    <option value="158" label="Pays-Bas">Pays-Bas</option>
+    <option value="175" label="Pérou">Pérou</option>
+    <option value="176" label="Philippines">Philippines</option>
+    <option value="178" label="Pologne">Pologne</option>
+    <option value="79" label="Polynésie française">Polynésie française</option>
+    <option value="180" label="Porto Rico">Porto Rico</option>
+    <option value="179" label="Portugal">Portugal</option>
+    <option value="181" label="Qatar">Qatar</option>
+    <option value="44" label="République centrafricaine">République centrafricaine</option>
+    <option value="53" label="République démocratique du Congo">République démocratique du Congo</option>
+    <option value="65" label="République dominicaine">République dominicaine</option>
+    <option value="61" label="République tchèque">République tchèque</option>
+    <option value="182" label="Réunion">Réunion</option>
+    <option value="183" label="Roumanie">Roumanie</option>
+    <option value="236" label="Royaume-Uni">Royaume-Uni</option>
+    <option value="184" label="Russie">Russie</option>
+    <option value="185" label="Rwanda">Rwanda</option>
+    <option value="247" label="Sahara occidental">Sahara occidental</option>
+    <option value="188" label="Saint-Christophe-et-Niévès">Saint-Christophe-et-Niévès</option>
+    <option value="194" label="Saint-Marin">Saint-Marin</option>
+    <option value="191" label="Saint-Pierre-et-Miquelon">Saint-Pierre-et-Miquelon</option>
+    <option value="99" label="Saint-Siège ">Saint-Siège </option>
+    <option value="192" label="Saint-Vincent-et-les-Grenadines">Saint-Vincent-et-les-Grenadines</option>
+    <option value="187" label="Sainte-Hélène">Sainte-Hélène</option>
+    <option value="189" label="Sainte-Lucie">Sainte-Lucie</option>
+    <option value="68" label="Salvador">Salvador</option>
+    <option value="193" label="Samoa">Samoa</option>
+    <option value="6" label="Samoa américaines">Samoa américaines</option>
+    <option value="195" label="Sao Tomé-et-Principe">Sao Tomé-et-Principe</option>
+    <option value="197" label="Sénégal">Sénégal</option>
+    <option value="199" label="Seychelles">Seychelles</option>
+    <option value="200" label="Sierra Leone">Sierra Leone</option>
+    <option value="201" label="Singapour">Singapour</option>
+    <option value="203" label="Slovaquie">Slovaquie</option>
+    <option value="204" label="Slovénie">Slovénie</option>
+    <option value="206" label="Somalie">Somalie</option>
+    <option value="212" label="Soudan">Soudan</option>
+    <option value="211" label="Sri Lanka">Sri Lanka</option>
+    <option value="216" label="Suède">Suède</option>
+    <option value="217" label="Suisse">Suisse</option>
+    <option value="213" label="Suriname">Suriname</option>
+    <option value="215" label="Swaziland">Swaziland</option>
+    <option value="218" label="Syrie">Syrie</option>
+    <option value="220" label="Tadjikistan">Tadjikistan</option>
+    <option value="219" label="Taïwan">Taïwan</option>
+    <option value="221" label="Tanzanie">Tanzanie</option>
+    <option value="45" label="Tchad">Tchad</option>
+    <option value="80" label="Terres australes françaises">Terres australes françaises</option>
+    <option value="34" label="Territoire britannique de l'Océan Indien">Territoire britannique de l'Océan Indien</option>
+    <option value="222" label="Thaïlande">Thaïlande</option>
+    <option value="223" label="Timor Oriental">Timor Oriental</option>
+    <option value="224" label="Togo">Togo</option>
+    <option value="225" label="Tokélaou">Tokélaou</option>
+    <option value="226" label="Tonga">Tonga</option>
+    <option value="227" label="Trinité-et-Tobago">Trinité-et-Tobago</option>
+    <option value="228" label="Tunisie">Tunisie</option>
+    <option value="230" label="Turkménistan">Turkménistan</option>
+    <option value="229" label="Turquie">Turquie</option>
+    <option value="232" label="Tuvalu">Tuvalu</option>
+    <option value="234" label="Ukraine">Ukraine</option>
+    <option value="239" label="Uruguay">Uruguay</option>
+    <option value="241" label="Vanuatu">Vanuatu</option>
+    <option value="242" label="Venezuela">Venezuela</option>
+    <option value="243" label="VietNam">VietNam</option>
+    <option value="246" label="Wallis-et-Futuna">Wallis-et-Futuna</option>
+    <option value="248" label="Yémen">Yémen</option>
+    <option value="2" label="Yougoslavie">Yougoslavie</option>
+    <option value="249" label="Zambie">Zambie</option>
+    <option value="250" label="Zimbabwe">Zimbabwe</option>
+</select>                                    </div>
+                                    <div class="col-md-6 col-xs-12">
+                                        <label for="" id="" class="form-inline"><span style="color: red;">*</span>Année d'obtention du bac</label>
+                                        
+<select name="annee_bac" id="annee_bac" class="form-control">
+    <option value="" label="-- Sélectionnez --" selected="selected">-- Sélectionnez --</option>
+    <option value="58" label="2026">2026</option>
+    <option value="55" label="2025">2025</option>
+    <option value="53" label="2024">2024</option>
+    <option value="51" label="2023">2023</option>
+    <option value="50" label="2022">2022</option>
+    <option value="41" label="2021">2021</option>
+    <option value="38" label="2020">2020</option>
+    <option value="28" label="2019">2019</option>
+    <option value="1" label="2018">2018</option>
+    <option value="2" label="2017">2017</option>
+    <option value="3" label="2016">2016</option>
+    <option value="4" label="2015">2015</option>
+    <option value="5" label="2014">2014</option>
+    <option value="6" label="2013">2013</option>
+    <option value="7" label="2012">2012</option>
+    <option value="8" label="2011">2011</option>
+    <option value="9" label="2010">2010</option>
+    <option value="10" label="2009">2009</option>
+    <option value="11" label="2008">2008</option>
+    <option value="12" label="2007">2007</option>
+    <option value="13" label="2006">2006</option>
+    <option value="14" label="2005">2005</option>
+    <option value="15" label="2004">2004</option>
+    <option value="16" label="2003">2003</option>
+    <option value="17" label="2002">2002</option>
+    <option value="18" label="2001">2001</option>
+    <option value="19" label="2000">2000</option>
+    <option value="20" label="1999">1999</option>
+    <option value="21" label="1998">1998</option>
+    <option value="22" label="1997">1997</option>
+    <option value="33" label="1996">1996</option>
+    <option value="23" label="1995">1995</option>
+    <option value="40" label="1994">1994</option>
+    <option value="35" label="1993">1993</option>
+    <option value="24" label="1992">1992</option>
+    <option value="31" label="1991">1991</option>
+    <option value="39" label="1990">1990</option>
+    <option value="25" label="1989">1989</option>
+    <option value="42" label="1988">1988</option>
+    <option value="26" label="1987">1987</option>
+    <option value="32" label="1986">1986</option>
+    <option value="43" label="1985">1985</option>
+    <option value="44" label="1984">1984</option>
+    <option value="45" label="1983">1983</option>
+    <option value="46" label="1982">1982</option>
+    <option value="29" label="1981">1981</option>
+    <option value="47" label="1980">1980</option>
+    <option value="52" label="1979">1979</option>
+    <option value="37" label="1977">1977</option>
+    <option value="36" label="1950">1950</option>
+</select>                                    </div>
+                                </div> <!-- row -->
+                                <div class="row">
+                                    <div class="col-md-6 col-xs-12">
+                                        <label for="" id="" class="form-inline">Numéro de table</label>
+                                        
+<input type="text" name="numero_table" id="numero_table" value="" class="form-control" />                                    </div>
+                                    <div class="col-md-6 col-xs-12">
+                                        <label for="" id="" class="form-inline"><span style="color: red;">*</span>Type de baccalauréat</label>
+                                        
+<select name="type_baccalaureat" id="type_baccalaureat" class="form-control">
+    <option value="" label="-- Sélectionnez --" selected="selected">-- Sélectionnez --</option>
+    <option value="1" label="Scientifique">Scientifique</option>
+    <option value="2" label="Littéraire">Littéraire</option>
+    <option value="3" label="Technique">Technique</option>
+    <option value="4" label="Professionnel">Professionnel</option>
+</select>                                    </div>
+                                </div> <!-- row -->
+                                <div class="row">
+                                    <div class="col-md-12 col-xs-12">
+                                        <div class="alert alert-danger">
+                                            <div style="text-align: center;">
+                                                <h6><i class="fa fa-exclamation-triangle"></i> Important !</h6>
+                                            </div>
+                                            <ul>
+                                                <li>
+                                                    * La moyenne à renseigner est celle obtenue au BAC
+                                                </li>
+                                                <li>
+                                                    * Les moyennes obtenues en classe de terminale et les moyennes partielles obtenues au BAC ne sont pas autorisées
+                                                </li>
+                                                <li>
+                                                    * La moyenne doit être une valeur numérique comprise entre 10 et 20.
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-4 col-xs-12">
+                                        <label for="" id="" class="form-inline"><span style="color: red;">*</span>Série</label>
+                                        
+<input type="text" name="serie" id="serie" value="" class="form-control" />                                    </div>
+                                    <div class="col-md-4 col-xs-12">
+                                        <label for="" id="" class="form-inline"><span style="color: red;">*</span>Lycée</label>
+                                        
+<input type="text" name="lycee" id="lycee" value="" class="form-control" />                                    </div>
+                                    <div class="col-md-4 col-xs-12">
+                                        <label for="" id="" class="form-inline"><span style="color: red;">*</span>Moyenne bac</label>
+                                        
+<input type="text" name="moyenne_bac" id="moyenne_bac" value="" class="form-control" />                                    </div>
+                                </div> <!-- row -->
+                                <div class="row">
+                                    <div class="col-md-6 col-xs-12">
+                                        <label for="" id="" class="form-inline"><span style="color: red;">*</span>Fichier
+                                            attestation bac (Format PDF)</label>
+                                        <dt id="fileAattestation-label">&#160;</dt>
+<dd>
+<input type="file" name="fileAattestation" id="fileAattestation" /></dd>                                    </div>
+                                    <div class="col-md-6 col-xs-12">
+                                        <label for="" id="" class="form-inline"><span style="color: red;">*</span>Fichier
+                                            relev&eacute; de notes bac (Format PDF)</label>
+                                        <dt id="fileReleve-label">&#160;</dt>
+<dd>
+<input type="file" name="fileReleve" id="fileReleve" /></dd>                                    </div>
+                                </div> 
+                                
+                                
+                                <div class="row">
+                                    <div class="col-md-12 col-xs-12">
+                                        <hr/>
+                                    </div>
+                                </div>
+                                
+                                
+                                
+                                                                
+                                
+                                <div class="row">
+                                                
+                                    <div class="col-md-4 col-xs-12">
+                                        <label class="form-inline" for=""><span style="color: red;">*</span>Moyenne en classe de terminale ( T<sup>le</sup> )?</label>
+                                        
+<input type="text" name="moyenne_tle" id="moyenne_tle" value="" class="form-control" />                                        
+                                                                            </div>
+
+                                    <div class="col-md-4 col-xs-12">
+                                        <label class="form-inline" for=""><span style="color: red;">*</span>Moyenne en classe de prémière ( 1<sup>ère</sup> )?</label>
+                                        
+<input type="text" name="moyenne_premiere" id="moyenne_premiere" value="" class="form-control" />                                        
+                                        
+                                                                            </div>
+
+                                    <div class="col-md-4 col-xs-12">
+                                        <label class="form-inline" for=""><span style="color: red;">*</span>Moyenne en classe de seconde ( 2<sup>nd</sup> ) ?</label>
+                                        
+<input type="text" name="moyenne_seconde" id="moyenne_seconde" value="" class="form-control" />                                        
+                                                                            </div>
+
+                                </div> 
+
+
+                                <div class="row">
+
+                                    <div class="col-md-12 col-xs-12">
+                                        <label class="form-inline" for=""><span style="color: red;">*</span>Type de lycée fréquanté ?</label>
+                                        
+<select name="type_lyce" id="type_lyce" class="form-control">
+    <option value="" label="-- Sélectionnez le type lycée  --" selected="selected">-- Sélectionnez le type lycée  --</option>
+    <option value="Publique" label="Publique">Publique</option>
+    <option value="Privée Laïc" label="Privée Laïc">Privée Laïc</option>
+    <option value="Séminaire" label="Séminaire">Séminaire</option>
+    <option value="PMK" label="PMK">PMK</option>
+</select>                                        
+                                                                            </div>
+
+                                </div>
+
+                                <div class="row">
+
+                                    <div class="col-md-4 col-xs-12">
+                                        <label class="form-inline" for=""><span style="color: red;">*</span>Combien de fois avez vous fait la classe de seconde ( 2<sup>nd</sup> ) ?</label>
+                                        
+<input type="text" name="nb_redoublement_2nd" id="nb_redoublement_2nd" value="" class="form-control" />                                        
+                                        
+                                                                            </div>
+
+                                    <div class="col-md-4 col-xs-12">
+                                        <label class="form-inline" for=""><span style="color: red;">*</span>Combien de fois avez vous fait la classe de prémière ( 1<sup>ère</sup> ) ?</label>
+                                        
+<input type="text" name="nb_redoublement_1ere" id="nb_redoublement_1ere" value="" class="form-control" />                                        
+                                                                            </div>
+
+                                    <div class="col-md-4 col-xs-12">
+                                        <label class="form-inline" for=""><span style="color: red;">*</span>Combien de fois avez vous fait la classe de terminale ( T<sup>le</sup> ) ?</label>
+                                        
+<input type="text" name="nb_redoublement_terminale" id="nb_redoublement_terminale" value="" class="form-control" />                                        
+                                                                            </div>
+
+                                </div>
+                                
+                                     
+                            </div> 
+                        </div> 
+                        
+   
+                        <div class="panel panel-colorful panel-grey">
+                            <div class="panel-heading">
+                                <div class="panel-title">Informations complémentaires</div>
+                            </div> <!-- panel-heading -->
+                            <div class="panel-body">
+                                <div class="row">
+                                    <div class="col-md-6 col-xs-12">
+                                        <label for="" id="" class="form-inline"><span style="color: red;">*</span>Situation
+                                            matrimoniale </label>
+                                        
+<select name="situation_matrimoniale" id="situation_matrimoniale" class="form-control">
+    <option value="" label="-- Sélectionnez --" selected="selected">-- Sélectionnez --</option>
+    <option value="1" label="Célibataire">Célibataire</option>
+    <option value="2" label="Marié(e)">Marié(e)</option>
+    <option value="3" label="Divorcé(e)">Divorcé(e)</option>
+</select>                                    </div>
+                                    <div class="col-md-3 col-xs-12">
+                                        <label for="" id="" class="form-inline"><span style="color: red;">*</span>Numéro portable (WhatsApp de préference)</label>
+                                        
+<input type="text" name="telephone1" id="telephone1" value="" type="tel" class="form-control" />                                        <!--<span id="error-msg" class="hide" style="color: red;">Invalide</span>-->
+                                    </div>
+                                    <div class="col-md-3 col-xs-12">
+                                        <label for="" id="" class="form-inline"><span style="color: red;">*</span>Autre numéro</label>
+                                        
+<input type="text" name="telephone2" id="telephone2" value="" class="form-control" />                                        <!--<span id="error-msg2" class="hide" style="color: red;">Invalide</span>-->
+                                    </div>
+                                </div> <!-- row -->
+                                <div class="row">
+                                    
+                                    <div class="col-md-12 col-xs-12">
+                                        <label for="" id="" class="form-inline"><span style="color: red;">*</span>Adresse du domicile</label>
+                                        
+<input type="text" name="adresse_domicile" id="adresse_domicile" value="" class="form-control" />                                    </div>
+                                </div> <!-- row -->
+                                <div class="row">
+                                    <div class="col-md-6 col-xs-12">
+                                        <label for="" id="" class="form-inline"><span style="color: red;">*</span>Adresse
+                                            email ( GMAIL )</label>
+                                        
+<input type="text" name="adresse_email1" id="adresse_email1" value="" class="form-control" />                                                                            </div>
+                                    <div class="col-md-6 col-xs-12">
+                                        <span style="color: red;">*</span>Salari&eacute;
+                                        
+<select name="salarie" id="salarie" class="form-control">
+    <option value="" label="-- Sélectionnez --" selected="selected">-- Sélectionnez --</option>
+    <option value="1" label="Oui">Oui</option>
+    <option value="0" label="Non">Non</option>
+</select>                                    </div>
+                                </div> <!-- row -->
+                                <div class="row">
+                                    <div class="col-md-6 col-xs-12">
+                                        <label for="" id="" class="form-inline"><span style="color: red;">*</span>Disposez-vous
+                                            d'un ordinateur portable ?</label>
+                                        
+<select name="ordinateur" id="ordinateur" class="form-control">
+    <option value="" label="-- Sélectionnez --" selected="selected">-- Sélectionnez --</option>
+    <option value="1" label="Oui">Oui</option>
+    <option value="0" label="Non">Non</option>
+</select>                                    </div>
+                                    <div class="col-md-6 col-xs-12">
+                                        <label for="" id="" class="form-inline"><span style="color: red;">*</span>Disposez-vous
+                                            d'une tablette ?</label>
+                                        
+<select name="tablette" id="tablette" class="form-control">
+    <option value="" label="-- Sélectionnez --" selected="selected">-- Sélectionnez --</option>
+    <option value="1" label="Oui">Oui</option>
+    <option value="0" label="Non">Non</option>
+</select>                                    </div>
+                                </div> <!-- row -->
+                                <div class="row">
+                                    <div class="col-md-6 col-xs-12">
+                                        <label for="" id="" class="form-inline"><span style="color: red;">*</span>Avez-vous un
+                                            handicap particulier ?</label>
+                                        
+<select name="handicap" id="handicap" class="form-control">
+    <option value="" label="-- Sélectionnez --" selected="selected">-- Sélectionnez --</option>
+    <option value="1" label="Oui">Oui</option>
+    <option value="0" label="Non">Non</option>
+</select>                                    </div>
+                                    <div class="col-md-6 col-xs-12">
+                                        <label for="" id="" class="form-inline">Si OUI, indiquez lequel </label>
+                                        
+<input type="text" name="desc_handicap" id="desc_handicap" value="" class="form-control" />                                                                            </div>
+                                </div> <!-- row -->
+                                
+                                
+                                <div class="row">
+                                    <div class="col-md-6 col-xs-12">
+                                        <label class="form-inline" for=""><span style="color: red;">*</span> Personne à prevenir en cas de besoin?</label>
+                                        
+<input type="text" name="personne_contact" id="personne_contact" value="" class="form-control" />                                                                            </div>
+                                    <div class="col-md-3 col-xs-12">
+                                        <label class="form-inline" for=""><span style="color: red;">*</span> Contact de la personne à prevenir 1 </label>
+                                        
+<input type="text" name="contact_person_prevenir1" id="contact_person_prevenir1" value="" class="form-control" />                                                                            </div>
+                                    <div class="col-md-3 col-xs-12">
+                                        <label class="form-inline" for=""><span style="color: red;">*</span> Contact de la personne à prevenir 2</label>
+                                        
+<input type="text" name="contact_person_prevenir2" id="contact_person_prevenir2" value="" class="form-control" />                                                                            </div>
+                                </div>
+
+                                
+                            </div> 
+                        </div> 
+                        
+
+
+                                                
+                        
+                        
+                        
+                            <div class="panel panel-colorful panel-grey">
+                                <div class="panel-heading">
+                                    <div class="panel-title">Situation sociale</div>
+                                    <div class="panel-body">
+                                        
+                                            <div class="row">
+                                                <div class="col-md-4 col-xs-12">
+                                                    <label class="form-inline" for=""><span style="color: red;">*</span>Métier du père</label>
+                                                    
+<select name="metier_pere" id="metier_pere" class="form-control">
+    <option value="" label="-- Sélectionnez le métier du père --" selected="selected">-- Sélectionnez le métier du père --</option>
+    <option value="Fonctionnaire" label="Fonctionnaire">Fonctionnaire</option>
+    <option value="Commerçant" label="Commerçant">Commerçant</option>
+    <option value="Sans emploi" label="Sans emploi">Sans emploi</option>
+    <option value="Autre" label="Autre">Autre</option>
+</select>                                                    
+                                                                                                    </div>
+                                                
+                                                <div class="col-md-4 col-xs-12">
+                                                    <label class="form-inline" for=""><span style="color: red;">*</span>Métier de la mère</label>
+                                                    
+<select name="metier_mere" id="metier_mere" class="form-control">
+    <option value="" label="-- Sélectionnez le métier de la mère --" selected="selected">-- Sélectionnez le métier de la mère --</option>
+    <option value="Fonctionnaire" label="Fonctionnaire">Fonctionnaire</option>
+    <option value="Commerçant" label="Commerçant">Commerçant</option>
+    <option value="Sans emploi/ménagère" label="Sans emploi/ménagère">Sans emploi/ménagère</option>
+    <option value="Autre" label="Autre">Autre</option>
+</select>                                                    
+                                                                                                    </div>
+
+                                                <div class="col-md-4 col-xs-12">
+                                                    <label class="form-inline" for=""><span style="color: red;">*</span>Statut </label>
+                                                    
+<select name="statut_etudiant" id="statut_etudiant" class="form-control">
+    <option value="" label="-- Sélectionnez votre statut  --" selected="selected">-- Sélectionnez votre statut  --</option>
+    <option value="Orphelin de mère" label="Orphelin de mère">Orphelin de mère</option>
+    <option value="Orphelin de père" label="Orphelin de père">Orphelin de père</option>
+    <option value="Orphelin de père et de mère" label="Orphelin de père et de mère">Orphelin de père et de mère</option>
+    <option value="Pupille de la nation" label="Pupille de la nation">Pupille de la nation</option>
+    <option value="Indigent" label="Indigent">Indigent</option>
+    <option value="0" label="Situation normale">Situation normale</option>
+</select>                                                    
+                                                    
+                                                                                                    </div>
+                                            </div> 
+
+                                                
+                                            <div class="row">
+                                                <div class="col-md-6 col-xs-12">
+                                                    <label class="form-inline" for="">Nombre de frère(s) et sœur(s) à la charge des parents</label>
+                                                    
+<select name="nombre_frere_soeur_a_charge" id="nombre_frere_soeur_a_charge" class="form-control">
+    <option value="" label="-- Sélectionnez le nombre de frère et sœurs à charge des parents  --" selected="selected">-- Sélectionnez le nombre de frère et sœurs à charge des parents  --</option>
+    <option value="[0-5]" label="[0-5]">[0-5]</option>
+    <option value="[5-10]" label="[5-10]">[5-10]</option>
+    <option value="[+10]" label="[+10]">[+10]</option>
+</select>                                                    
+                                                    
+                                                                                                    </div>
+                                                
+                                                
+                                                <div class="col-md-6 col-xs-12">
+                                                    <label class="form-inline" for=""><span style="color: red;">*</span>Avez vous un enfant ?</label>
+                                                    
+<select name="est_parent_yes_no" id="est_parent_yes_no" class="form-control">
+    <option value="" label="-- Sélectionnez la réponse correspondante  --" selected="selected">-- Sélectionnez la réponse correspondante  --</option>
+    <option value="1" label="Oui">Oui</option>
+    <option value="0" label="Non">Non</option>
+</select>                                                    
+                                                                                                    </div>
+                                            </div> 
+
+                                    </div> 
+                                </div>
+                            </div>
+                            
+                            
+                            
+                            
+                            <div class="panel panel-colorful panel-grey">
+                                <div class="panel-heading">
+                                    <div class="panel-title">Loisir</div>
+                                    <div class="panel-body">
+
+                                        
+                                        <div class="row">
+                                            <div class="col-md-3 col-xs-12">
+                                                <label class="form-inline" for=""><span style="color: red;">*</span>Êtes vous sportif de haut niveau ?</label>
+                                                
+<select name="sportif_haut_niveau" id="sportif_haut_niveau" class="form-control">
+    <option value="" label="-- Sélectionnez la réponse correspondante  --" selected="selected">-- Sélectionnez la réponse correspondante  --</option>
+    <option value="1" label="Oui">Oui</option>
+    <option value="0" label="Non">Non</option>
+</select>                                                
+                                                                                            </div>
+                                            
+                                            
+                                            <div class="col-md-3 col-xs-12">
+                                                <label class="form-inline" for=""><span style="color: red;">*</span>Êtes vous artiste de haut niveau ?</label>
+                                                
+<select name="artiste_haut_niveau" id="artiste_haut_niveau" class="form-control">
+    <option value="" label="-- Sélectionnez la réponse correspondante  --" selected="selected">-- Sélectionnez la réponse correspondante  --</option>
+    <option value="1" label="Oui">Oui</option>
+    <option value="0" label="Non">Non</option>
+</select>                                                
+                                                                                            </div>
+
+                                            <div class="col-md-6 col-xs-12">
+                                                <label class="form-inline" for=""><span style="color: red;">*</span>Participez vous à des activités sociales (association, religion, sport , musique, danse, …)? </label>
+                                                
+<select name="participe_activite_social" id="participe_activite_social" class="form-control">
+    <option value="" label="-- Sélectionnez la réponse correspondante  --" selected="selected">-- Sélectionnez la réponse correspondante  --</option>
+    <option value="1" label="Oui">Oui</option>
+    <option value="0" label="Non">Non</option>
+</select>                                                
+                                                                                            </div>
+                                        </div> 
+
+
+                                    </div> 
+                                </div>
+                            </div>
+                            
+                            
+                            
+                            
+                            
+                            
+                            
+                            <div class="panel panel-colorful panel-grey">
+                                <div class="panel-heading">
+                                    <div class="panel-title">Situation socio-économique</div>
+                                    <div class="panel-body">
+
+                                        
+                                        <div class="row">
+                                            <div class="col-md-4 col-xs-12">
+                                                <label class="form-inline" for=""><span style="color: red;">*</span>Lieu de résidence des parents ?</label>
+                                                
+<input type="text" name="lieu_residence_parent" id="lieu_residence_parent" value="" class="form-control" />                                                                                            </div>
+                                            
+                                            
+                                            <div class="col-md-4 col-xs-12">
+                                                <label class="form-inline" for=""><span style="color: red;">*</span>Type d'activites des parents ?</label>
+                                                
+<select name="type_activite_parent" id="type_activite_parent" class="form-control">
+    <option value="" label="-- Sélectionnez le type d'actités des parents  --" selected="selected">-- Sélectionnez le type d'actités des parents  --</option>
+    <option value="Chômeur-sans profession" label="Chômeur-sans profession">Chômeur-sans profession</option>
+    <option value="Agriculteurs-exploitants" label="Agriculteurs-exploitants">Agriculteurs-exploitants</option>
+    <option value="Artisans-commerçants" label="Artisans-commerçants">Artisans-commerçants</option>
+    <option value="Ouvriers-Employés" label="Ouvriers-Employés">Ouvriers-Employés</option>
+    <option value="Cadres supérieurs - chef d’entreprises, professions libérales" label="Cadres supérieurs-chef d’entreprises, professions libérales">Cadres supérieurs-chef d’entreprises, professions libérales</option>
+    <option value="Autre" label="Autre">Autre</option>
+</select>                                                
+                                                                                            </div>
+
+                                            <div class="col-md-4 col-xs-12">
+                                                <label class="form-inline" for=""><span style="color: red;">*</span>Revenu minimum des parents ?</label>
+                                                
+<select name="revenu_minimum_parent" id="revenu_minimum_parent" class="form-control">
+    <option value="" label="-- Sélectionnez le niveau de revenu des parents  --" selected="selected">-- Sélectionnez le niveau de revenu des parents  --</option>
+    <option value="[Inférieur à 100 000 par mois]" label="[Inferieur à 100 000 par mois]">[Inferieur à 100 000 par mois]</option>
+    <option value="[100 000, 200 000]" label="[100 000, 200 000]">[100 000, 200 000]</option>
+    <option value="[Superieur à 200 000]" label="[ superieur à 200 000]">[ superieur à 200 000]</option>
+</select>                                                
+                                                
+                                                                                            </div>
+                                        </div> 
+
+                                        
+                                    </div> 
+                                </div>
+                            </div>
+  
+                        
+                            <div class="panel panel-colorful panel-grey">
+                                <div class="panel-heading">
+                                    <div class="panel-title">Informations - Souhait orientation </div>
+                                    <div class="panel-body">
+
+                                        
+                                        <div class="row">
+                                            
+                                            <div class="col-md-12 col-xs-12">
+                                                <label class="form-inline" for=""><span style="color: red;">*</span>Désire d’orientation professionnelle ?</label>
+                                                
+<select name="desir_orientation" id="desir_orientation" class="form-control">
+    <option value="" label="-- Sélectionnez votre désir d'orientation professionnelle   --" selected="selected">-- Sélectionnez votre désir d'orientation professionnelle   --</option>
+    <option value="Sciences" label="Sciences">Sciences</option>
+    <option value="Technologies" label="Technologies">Technologies</option>
+    <option value="Lettres" label="Lettres">Lettres</option>
+    <option value="Industries" label="Industries">Industries</option>
+</select>                                                
+                                                                                            </div>
+
+                                        </div> 
+
+                                        
+                                        <div class="error" style="text-align: center;">
+                                            <span style="color: red;"></span>
+                                        </div>
+                                    </div> 
+                                </div>
+                            </div>
+                            
+                            
+                        
+                        <div class="alert alert-info">
+                                    <strong class="c-red" style=" font-size: 1.5em;">Remarque :</strong> 
+                                    <br>
+
+                                    <hr/>
+
+                                    <strong style="font-size: 1.5em;">
+                                        Cher(e) bachelier(e), avant de soumettre votre dossier, veuillez au strict respect des consignes suivantes : 
+                                    </strong>
+                                
+                                
+                                    <span style="font-size: 1.5em;">
+                                        <ol>
+                                            <li>
+                                                1. Ecrire correctement vos noms, prénoms, la date de naissance et le lieu de naissance en conformité avec vos documents d’identité ;
+                                            </li>
+                                            <li>
+                                                2. Chaque fichier joint sur la plateforme doit être intégralement lisible ;
+                                            </li>
+                                            <li>
+                                                3. Tous les fichiers demandés doivent être fournis et conformes ;
+                                            </li>
+                                            <li>
+                                                4. La série et l’année d’obtention du baccalauréat doivent être conformes à l’attestation et au relevé de notes joints ;
+                                            </li>
+                                            <li>
+                                                5. La moyenne renseignée sur la plateforme doit être exactement celle figurant sur le relevé de notes joint ;
+                                            </li>
+                                            <li>
+                                                6. Soumettre votre dossier de candidature dans la rubrique qui correspond à votre statut (‘’bac étranger’’ ou ‘’ancien bac’’).
+                                            </li>
+
+                                        </ol>
+                                    </span>
+
+                                
+                                
+                                
+                                    <hr/>
+                                    <strong style="color: red; font-size: 1.5em;">
+                                        NB: Toute irrégularité constatée entrainera le rejet du dossier soumis.
+                                    </strong>
+                                     <br/>
+                                    <strong style="color: green; font-size: 1.5em;">
+                                        (Cliquer sur &lt;&lt;Lu et approuvé &gt;&gt; afin d'activer la sounission du formulaire)
+                                    </strong>
+
+                                    <hr/>
+
+                            
+                                    <strong style="color: green; font-size: 1.5em;">
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox" value="approuve" id="approbation">
+
+                                            <label class="form-check-label" for="approbation">
+                                              Lu et approuvé
+                                            </label>
+                                        </div><!-- comment -->
+                                    </strong>
+                            
+                            
+
+                                </div>
+                        
+                        
+                        
+                        
+                        
+                        
+                        
+<input type="submit" name="enregistrer" id="enregistrer" value="Enregistrer" class="btn btn-principal" />                    </form>
+                </div>
+            </div> <!-- info block -->
+        </div> <!-- col-md-12 -->
+    </div> <!-- row -->
+</div>
+    </div>
+</div>
+
+
+<script type="text/javascript">
+jQuery(function($){
+	var numerosTelValides = true;
+	 $("#telephone1").intlTelInput();
+
+	 var telInput = $("#telephone1"),
+	  errorMsg = $("#error-msg");
+
+	// initialise plugin
+	telInput.intlTelInput();
+
+	var reset = function() {
+	  telInput.removeClass("ui-state-error");
+	  errorMsg.addClass("hide");
+	};
+
+	// on blur: validate
+	telInput.blur(function() {
+		numerosTelValides = false;
+		var number1 = telInput.intlTelInput("getNumber");
+		
+	  reset();
+	  if(number1.length == 13 && number1.startsWith("+22178")){
+		  numerosTelValides = true;
+	  }
+	  else{
+	  if ($.trim(telInput.val())) {
+	    if (telInput.intlTelInput("isValidNumber")) {
+	    	numerosTelValides = true;
+	    } else {
+	      telInput.addClass("ui-state-error");
+	      errorMsg.removeClass("hide");
+	    }
+	  }
+	  }
+	});
+
+	// on keyup / change flag: reset
+	telInput.on("keyup change", reset);
+
+
+	var numerosTelValides2 = true;
+	$("#telephone2").intlTelInput();
+
+	 var telInput2 = $("#telephone2"),
+	  errorMsg2 = $("#error-msg2");
+          
+          
+        var numerosTelValides3 = true;
+	$("#contact_person_prevenir1").intlTelInput();
+
+	 var telInput3 = $("#contact_person_prevenir1"),
+	  errorMsg3 = $("#error-msg3");
+          
+          // initialise plugin
+	telInput3.intlTelInput();
+        
+        
+        
+        var numerosTelValides4 = true;
+	$("#contact_person_prevenir2").intlTelInput();
+
+        var telInput4 = $("#contact_person_prevenir2"),
+        errorMsg4 = $("#error-msg4");
+          
+          // initialise plugin
+	telInput3.intlTelInput();
+
+	// initialise plugin
+	telInput2.intlTelInput();
+
+	var reset2 = function() {
+	  telInput2.removeClass("ui-state-error");
+	  errorMsg2.addClass("hide");
+	};
+
+	// on blur: validate
+	telInput2.blur(function() {
+		numerosTelValides2 = false;
+		var number2 = telInput2.intlTelInput("getNumber");
+		
+	  reset2();
+	  if(number2.length == 13 && number2.startsWith("+22178")){
+		  numerosTelValides2 = true;
+	  }
+	  else{
+	  if ($.trim(telInput2.val())) {
+	    if (telInput2.intlTelInput("isValidNumber")) {
+	    	numerosTelValides2 = true;
+	    } else {
+	      telInput2.addClass("ui-state-error");
+	      errorMsg2.removeClass("hide");
+	    }
+	  }
+	  }
+	});
+
+	// on keyup / change flag: reset
+	telInput2.on("keyup change", reset2);
+	
+	$('#filePiece').ace_file_input({
+		no_file:"Fichier pi&egrave;ce d’identification",
+		btn_choose:'Choisir',
+		btn_change:'Changer',
+		droppable:false,
+		onchange:null,
+		thumbnail:false, //| true | large
+		whitelist:'xls',
+		blacklist:'xls'
+		//onchange:''
+		//
+	});
+	$('#filePiece-label').remove();
+	
+$('#fileAattestation').ace_file_input({
+	no_file:"Fichier attestation bac",
+	btn_choose:'Choisir',
+	btn_change:'Changer',
+	droppable:false,
+	onchange:null,
+	thumbnail:false
+});
+$('#fileAattestation-label').remove();
+
+$('#fileReleve').ace_file_input({
+	no_file:"Fichier relev&eacute; de notes bac",
+	btn_choose:'Choisir',
+	btn_change:'Changer',
+	droppable:false,
+	onchange:null,
+	thumbnail:false
+});
+$('#fileReleve-label').remove();
+
+
+$("#form-infos-etranger").validate({
+    errorClass: "ui-state-error",
+    invalidHandler: function(form, validator) {
+        var errors = validator.numberOfInvalids();
+        if (errors) {
+	        var message = errors == 1
+	        ? 'Veuillez vérifier que le champ surligné est correctement renseigné !'
+	        : 'Veuillez vérifier que les champs surlignés sont correctement renseignés !';
+	        $("div.error span").html(message);
+	        $("div.error").show();
+	    }
+	    else {
+	        $("div.error").hide();
+        }
+    },
+submitHandler: function(form) {
+	telInput.val(telInput.intlTelInput("getNumber"));
+	telInput2.val(telInput2.intlTelInput("getNumber"));
+	if(!numerosTelValides || !numerosTelValides2){
+		$("div.error span").html("Veuillez vérifier que les champs Téléphone sont correctement renseignés !");
+        $("div.error").show();
+    return false;
+	}
+	else{
+		return true;
+		}
+},
+    rules: {
+    	prenoms: {
+            required: true
+        },
+        nom: {
+            required: true
+        },
+        sexe: {
+            required: true
+        },
+        nationalite: {
+            required: true
+        },
+        type_piece: {
+            required: true
+        },
+        numero_piece: {
+            required: true
+        },
+        pays_bac: {
+            required: true
+        },
+        annee_bac: {
+            required: true
+        },
+        annee_naissance: {
+            required: true
+        },
+        mois_naissance: {
+            required: true
+        },
+        jour_naissance: {
+            required: true
+        },
+        lieu_naissance: {
+            required: true
+        },
+        pays_naissance: {
+            required: true
+        },
+        lycee: {
+            required: true
+        },
+        serie: {
+            required: true
+        },
+        type_baccalaureat: {
+            required: true
+        },
+        moyenne_bac: {
+            required: true
+        },
+        situation_matrimoniale: {
+            required: true
+        },
+        telephone1: {
+            required: true
+        },
+        telephone2: {
+            required: true
+        },
+        adresse_domicile:{
+            required: true
+        },
+        adresse_email1: {
+        	customemail: true,
+        	required: true
+        },
+        ordinateur:{
+            required: true
+        },
+        tablette:{
+            required: true
+        },
+        handicap:{
+            required: true
+        },
+        salarie:{
+            required: true
+        }
+    },
+    messages: {
+        
+    },
+    errorPlacement: function(error, element) {
+        // Override error placement to not show error messages beside elements //
+    }
+});
+
+$.validator.addMethod("customemail", 
+	    function(value, element) {
+	        return /^([a-zA-Z0-9_\.\-])+\@(([a-zA-Z0-9\-])+\.)+([a-zA-Z0-9]{2,4})+$/.test(value);
+	    }, 
+	    ""
+	);
+
+});
+
+
+
+if($("#approbation").is(':checked')){
+       
+    $("#enregistrer").attr('disabled', false);
+}else{
+    $("#enregistrer").attr('disabled', true);
+}
+
+$("#approbation").change(function(){
+
+   if($("#approbation").is(':checked')){
+       
+        $("#enregistrer").attr('disabled', false);
+    }else{
+        $("#enregistrer").attr('disabled', true);
+    }
+})
+    
+
+
+
+
+</script>
+
+ <!-- Load jQuery from CDN so can run demo immediately -->
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
+  <script src="../build/js/intlTelInput.js"></script>
+  <script>
+    $("#telephone1").intlTelInput({
+      // allowDropdown: false,
+      // autoHideDialCode: false,
+        autoPlaceholder: "off",
+      // dropdownContainer: "body",
+      // excludeCountries: ["us"],
+      // formatOnDisplay: false,
+      // geoIpLookup: function(callback) {
+      //   $.get("http://ipinfo.io", function() {}, "jsonp").always(function(resp) {
+      //     var countryCode = (resp && resp.country) ? resp.country : "";
+      //     callback(countryCode);
+      //   });
+      // },
+      // hiddenInput: "full_number",
+      // initialCountry: "auto",
+      localizedCountries: { 'bf': 'Burkina' },
+      // nationalMode: false,
+      // onlyCountries: ['us', 'gb', 'ch', 'ca', 'do'],
+      placeholderNumberType: "MOBILE",
+      preferredCountries: ['BF', 'BF'],
+      // separateDialCode: true,
+      utilsScript: "/build/js/utils.js"
+    });
+    
+    $("#telephone2").intlTelInput({
+      // allowDropdown: false,
+        autoHideDialCode: true,
+        autoPlaceholder: "off",
+      // dropdownContainer: "body",
+      // excludeCountries: ["us"],
+      // formatOnDisplay: false,
+      // geoIpLookup: function(callback) {
+      //   $.get("http://ipinfo.io", function() {}, "jsonp").always(function(resp) {
+      //     var countryCode = (resp && resp.country) ? resp.country : "";
+      //     callback(countryCode);
+      //   });
+      // },
+      // hiddenInput: "full_number",
+        initialCountry: "BF",
+      // localizedCountries: { 'de': 'Deutschland' },
+      // nationalMode: false,
+      // onlyCountries: ['us', 'gb', 'ch', 'ca', 'do'],
+        placeholderNumberType: "MOBILE",
+      // preferredCountries: ['cn', 'jp'],
+      // separateDialCode: true,
+      utilsScript: "/build/js/utils.js"
+    });
+    
+    
+    
+    
+    
+    $("#contact_person_prevenir1").intlTelInput({
+      // allowDropdown: false,
+        autoHideDialCode: true,
+        autoPlaceholder: "off",
+      // dropdownContainer: "body",
+      // excludeCountries: ["us"],
+      // formatOnDisplay: false,
+      // geoIpLookup: function(callback) {
+      //   $.get("http://ipinfo.io", function() {}, "jsonp").always(function(resp) {
+      //     var countryCode = (resp && resp.country) ? resp.country : "";
+      //     callback(countryCode);
+      //   });
+      // },
+      // hiddenInput: "full_number",
+        initialCountry: "BF",
+      // localizedCountries: { 'de': 'Deutschland' },
+      // nationalMode: false,
+      // onlyCountries: ['us', 'gb', 'ch', 'ca', 'do'],
+        placeholderNumberType: "MOBILE",
+      // preferredCountries: ['cn', 'jp'],
+      // separateDialCode: true,
+      utilsScript: "/build/js/utils.js"
+    });
+    
+    
+      $("#contact_person_prevenir2").intlTelInput({
+      // allowDropdown: false,
+        autoHideDialCode: true,
+        autoPlaceholder: "off",
+      // dropdownContainer: "body",
+      // excludeCountries: ["us"],
+      // formatOnDisplay: false,
+      // geoIpLookup: function(callback) {
+      //   $.get("http://ipinfo.io", function() {}, "jsonp").always(function(resp) {
+      //     var countryCode = (resp && resp.country) ? resp.country : "";
+      //     callback(countryCode);
+      //   });
+      // },
+      // hiddenInput: "full_number",
+        initialCountry: "BF",
+      // localizedCountries: { 'de': 'Deutschland' },
+      // nationalMode: false,
+      // onlyCountries: ['us', 'gb', 'ch', 'ca', 'do'],
+        placeholderNumberType: "MOBILE",
+      // preferredCountries: ['cn', 'jp'],
+      // separateDialCode: true,
+      utilsScript: "/build/js/utils.js"
+    });
+    
+    
+    
+    
+    	var numerosTelValides = true;
+	 $("#telephone1").intlTelInput();
+
+	 var telInput = $("#telephone1"),
+	  errorMsg = $("#error-msg");
+
+	// initialise plugin
+	telInput.intlTelInput();
+
+	var reset = function() {
+	  telInput.removeClass("ui-state-error");
+	  errorMsg.addClass("hide");
+	};
+
+	// on blur: validate
+	telInput.blur(function() {
+		numerosTelValides = false;
+		var number1 = telInput.intlTelInput("getNumber");
+
+	  reset();
+	  if(number1.length == 13 && number1.startsWith("+22178")){
+		  numerosTelValides = true;
+	  }
+	  else{
+	  if ($.trim(telInput.val())) {
+	    if (telInput.intlTelInput("isValidNumber")) {
+	    	numerosTelValides = true;
+	    } else {
+	      telInput.addClass("ui-state-error");
+	      errorMsg.removeClass("hide");
+	    }
+	  }
+	  }
+	});
+
+	// on keyup / change flag: reset
+	telInput.on("keyup change", reset);
+
+
+	var numerosTelValides2 = true;
+	$("#telephone2").intlTelInput();
+
+	 var telInput2 = $("#telephone2"),
+	  errorMsg2 = $("#error-msg2");
+
+	// initialise plugin
+	telInput2.intlTelInput();
+
+	var reset2 = function() {
+	  telInput2.removeClass("ui-state-error");
+	  errorMsg2.addClass("hide");
+	};
+
+	// on blur: validate
+	telInput2.blur(function() {
+		numerosTelValides2 = false;
+		var number2 = telInput2.intlTelInput("getNumber");
+		
+	  reset2();
+	  if(number2.length == 13 && number2.startsWith("+22178")){
+		  numerosTelValides2 = true;
+	  }
+	  else{
+	  if ($.trim(telInput2.val())) {
+	    if (telInput2.intlTelInput("isValidNumber")) {
+	    	numerosTelValides2 = true;
+	    } else {
+	      telInput2.addClass("ui-state-error");
+	      errorMsg2.removeClass("hide");
+	    }
+	  }
+	  }
+	});
+
+	// on keyup / change flag: reset
+	telInput2.on("keyup change", reset2);
+    $("#mcpte").addClass("actif");
+  </script>
+
+<div class="section footer">
+    <div class="section-inner clearfix">
+        <div class="row">
+            <div class="col-md-4 col-sm-6 box" >
+                <div class="footer-armoirie hidden-xs">
+                    <img style="" src="../images/burkinafaso.png" alt="burkina faso" height="70px" class="">
+                </div>
+                <div class="footer-ministere">
+                    <h4>Burkina Faso</h4>
+                    <p>Ministère de l'Enseignement Supérieur de la Recherche Scientifique et de l'Innovation</p>
+                </div>
+            </div> <!-- col-md-4 -->
+
+            <div class="col-md-3 box" >
+                <h4 class="footer-box-title">Informations légales</h4>
+                <ul class="no-padding">
+                    <li><a href="../candidat/mentions-legales.html" class="link-text">Mentions Légales</a></li>
+                    <li><a href="../candidat/confidentialite.html" class="link-text">Engagement de Confidentialité</a></li>
+                    <li><a href="../candidat/protection-donnees.html" class="link-text">Protection des donn&eacute;es &agrave; caract&egrave;re personnel</a></li>
+                    <li><a href="../candidat/faq.html" class="link-text">FAQ</a></li>
+                </ul>
+            </div>
+
+            <div class="col-md-2 box">
+                <h4 class="footer-box-title">Liens Utiles</h4>
+                <ul style="color:#fff;" class="no-padding">
+                    <li><a href="http://www.mesrsi.gov.bf" target="_blank" class="link-text">mesrsi.gov.bf</a></li>
+                    <li><a href="http://www.mena.gov.bf" target="_blank" class="link-text">mena.gouv.bf</a></li>
+                    <li><a href="http://www.ciospb.bf/" target="_blank" class="link-text">ciospb.bf</a></li>
+                    <li><a href="http://foner-bf.com" target="_blank" class="link-text">foner.bf</a></li>
+                </ul>
+            </div>
+
+            <div class="col-md-3 box" >
+                <h4 class="footer-box-title">Nous Contacter</h4>
+                <div class="small-text">
+                    <strong>Téléphone : </strong> <br>
+                    (+226)  07 38 69 69 / 52 36 69 71 <br>
+                    <span class="small" style="font-style: italic">Tous les jours ouvrables de 8h00 à 18h00</span>
+                    <br><br>
+                    <strong>Email : </strong> <br>
+                    <a href="#" class="link-text">orientation@campusfaso.bf</a> <br>
+                    <a href="#" class="link-text">campusfaso@gmail.com</a>
+                    <br><br>
+                    <ul class="footer-social list-inline link-text">
+                        <li><a href="#"><i class="fa fa-youtube-play" class="link-text"></i></a></li>
+                        <li><a href="#"><i class="fa fa-facebook-square" class="link-text"></i></a></li>
+                        <li><a href="#"><i class="fa fa-twitter" class="link-text"></i></a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="section sub-footer">
+    <div class="footer-inner">
+        © 2018-2019 - CampusFaso - Ministère de l'Enseignement Supérieur, de la Recherche Scientitifique et de l'Innovation
+    </div>
+</div>
+<!-- footer -->
+
+<script type="text/javascript">
+			if('ontouchstart' in document.documentElement) document.write("<script src='../assets/js/jquery.mobile.custom.js'>"+"<"+"/script>");
+		</script>
+		<!-- page specific plugin scripts -->
+						<!-- page specific plugin scripts -->
+										
+							
+
+	<!-- ace scripts -->
+																						    <!-- script perso ajouté par Marcus (newsticker) -->
+		<script type="text/javascript" src="../assets/js/ace-extra.js"></script>
+<script type="text/javascript" src="../build/css/intlTelInput.css"></script>
+<script type="text/javascript" src="../assets/js/bootstrap.min.js"></script>
+<script type="text/javascript" src="../assets/js/dataTables/jquery.dataTables.js"></script>
+<script type="text/javascript" src="../assets/js/dataTables/jquery.dataTables.bootstrap.js"></script>
+<script type="text/javascript" src="../assets/js/dataTables/extensions/TableTools/js/dataTables.tableTools.js"></script>
+<script type="text/javascript" src="../assets/js/dataTables/extensions/ColVis/js/dataTables.colVis.js"></script>
+<script type="text/javascript" src="../assets/js/bootstrap-multiselect.js"></script>
+<script type="text/javascript" src="../assets/js/fuelux/fuelux.wizard.js"></script>
+<script type="text/javascript" src="../assets/js/jquery.validate.js"></script>
+<script type="text/javascript" src="../assets/js/additional-methods.js"></script>
+<script type="text/javascript" src="../assets/js/bootbox.js"></script>
+<script type="text/javascript" src="../assets/js/jquery.maskedinput.js"></script>
+<script type="text/javascript" src="../assets/js/select2.js"></script>
+<script type="text/javascript" src="../assets/js/jquery.ui.touch-punch.js"></script>
+<script type="text/javascript" src="../assets/js/chosen.jquery.js"></script>
+<script type="text/javascript" src="../assets/js/fuelux/fuelux.spinner.js"></script>
+<script type="text/javascript" src="../assets/js/date-time/bootstrap-datepicker.js"></script>
+<script type="text/javascript" src="../assets/js/bootstrap-colorpicker.js"></script>
+<script type="text/javascript" src="../assets/js/jquery.knob.js"></script>
+<script type="text/javascript" src="../assets/js/jquery.autosize.js"></script>
+<script type="text/javascript" src="../assets/js/jquery.inputlimiter.1.3.1.js"></script>
+<script type="text/javascript" src="../assets/js/bootstrap-tag.js"></script>
+<script type="text/javascript" src="../assets/js/fuelux/fuelux.tree.js"></script>
+<script type="text/javascript" src="../assets/js/ace/elements.scroller.js"></script>
+<script type="text/javascript" src="../assets/js/ace/elements.colorpicker.js"></script>
+<script type="text/javascript" src="../assets/js/ace/elements.fileinput.js"></script>
+<script type="text/javascript" src="../assets/js/ace/elements.typeahead.js"></script>
+<script type="text/javascript" src="../assets/js/ace/elements.wysiwyg.js"></script>
+<script type="text/javascript" src="../assets/js/ace/elements.spinner.js"></script>
+<script type="text/javascript" src="../assets/js/ace/elements.treeview.js"></script>
+<script type="text/javascript" src="../assets/js/ace/elements.wizard.js"></script>
+<script type="text/javascript" src="../assets/js/ace/elements.aside.js"></script>
+<script type="text/javascript" src="../assets/js/ace/ace.js"></script>
+<script type="text/javascript" src="../assets/js/ace/ace.ajax-content.js"></script>
+<script type="text/javascript" src="../assets/js/ace/ace.touch-drag.js"></script>
+<script type="text/javascript" src="../assets/js/ace/ace.sidebar.js"></script>
+<script type="text/javascript" src="../assets/js/ace/ace.sidebar-scroll-1.js"></script>
+<script type="text/javascript" src="../assets/js/ace/ace.submenu-hover.js"></script>
+<script type="text/javascript" src="../assets/js/ace/ace.widget-box.js"></script>
+<script type="text/javascript" src="../assets/js/ace/ace.settings.js"></script>
+<script type="text/javascript" src="../assets/js/ace/ace.settings-rtl.js"></script>
+<script type="text/javascript" src="../assets/js/ace/ace.settings-skin.js"></script>
+<script type="text/javascript" src="../assets/js/ace/ace.widget-on-reload.js"></script>
+<script type="text/javascript" src="../assets/js/ace/ace.searchbox-autocomplete.js"></script>
+<script type="text/javascript" src="../assets/js/jquery.gritter.js"></script>
+<script type="text/javascript" src="../js/plugins/jquery.ticker.min.js"></script>	<!-- inline scripts related to this page -->
+	<script type="text/javascript">
+
+        //added by Marcus
+        $('.ticker').ticker();
+
+			jQuery(function($) {
+				//datepicker
+			 var $sidebar = $('.sidebar').eq(0);
+			 if( !$sidebar.hasClass('h-sidebar') ) return;
+			
+			 $(document).on('settings.ace.top_menu' , function(ev, event_name, fixed) {
+				if( event_name !== 'sidebar_fixed' ) return;
+			
+				var sidebar = $sidebar.get(0);
+				var $window = $(window);
+			
+				//return if sidebar is not fixed or in mobile view mode
+				var sidebar_vars = $sidebar.ace_sidebar('vars');
+				if( !fixed || ( sidebar_vars['mobile_view'] || sidebar_vars['collapsible'] ) ) {
+					$sidebar.removeClass('lower-highlight');
+					//restore original, default marginTop
+					sidebar.style.marginTop = '';
+			
+					$window.off('scroll.ace.top_menu')
+					return;
+				}
+			
+			
+				 var done = false;
+				 $window.on('scroll.ace.top_menu', function(e) {
+			
+					var scroll = $window.scrollTop();
+					scroll = parseInt(scroll / 4);//move the menu up 1px for every 4px of document scrolling
+					if (scroll > 17) scroll = 17;
+			
+			
+					if (scroll > 16) {			
+						if(!done) {
+							$sidebar.addClass('lower-highlight');
+							done = true;
+						}
+					}
+					else {
+						if(done) {
+							$sidebar.removeClass('lower-highlight');
+							done = false;
+						}
+					}
+			
+					sidebar.style['marginTop'] = (17-scroll)+'px';
+				 }).triggerHandler('scroll.ace.top_menu');
+			
+			 }).triggerHandler('settings.ace.top_menu', ['sidebar_fixed' , $sidebar.hasClass('sidebar-fixed')]);
+			
+			 $(window).on('resize.ace.top_menu', function() {
+				$(document).triggerHandler('settings.ace.top_menu', ['sidebar_fixed' , $sidebar.hasClass('sidebar-fixed')]);
+			 });
+			
+			});
+		</script>
+</body>
+</html>

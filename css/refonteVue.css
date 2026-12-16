@@ -1,0 +1,327 @@
+/* Fichier inclus dans les different des vue spécifiques*/
+.container-fluid {
+    color: #212529;
+}
+
+.hide {
+    display: none;
+}
+
+.btn-principal, .btn-principal:focus {
+    background-color: #5cb85c !important;
+    border-color: #4cae4c !important;
+    color: #fff;
+    margin: 20px 10px 10px 0;
+}
+
+.info-block {
+    margin-bottom: 5px;
+}
+
+.border-grey {
+    border: solid 1px #CCC;
+}
+
+.info-block-inner {
+    padding: 10px 15px;
+}
+
+.box-title h3, .info-block h3 {
+    font-size: 18px;
+    text-transform: uppercase;
+    color: #fad311;
+    margin-top: 15px;
+    margin-bottom: 35px;
+    position: relative;
+    font-family: "montserrat", Helvetica, Arial, sans-serif;
+    font-weight: 700;
+}
+
+.info-block h3 {
+    margin-top: 10px;
+    color: #ed1c24;
+    letter-spacing: 1.3px;
+}
+
+.box-title h3:after, .info-block h3:after {
+    position: absolute;
+    content: "";
+    left: 0;
+    top: 35px;
+    width: 60px;
+    height: 3px;
+    background-color: rgba(24, 32, 49, 0.2);
+}
+
+.panel {
+    margin-bottom: 20px;
+    background-color: #ffffff;
+    border: 1px solid transparent;
+    border-radius: 4px;
+}
+
+.panel-heading {
+    padding: 10px 15px;
+    border-bottom: 1px solid transparent;
+    border-top-right-radius: 3px;
+    border-top-left-radius: 3px;
+}
+
+.panel-body {
+    padding: 15px;
+}
+
+.panel-grey.panel-colorful {
+    background-color: #f1F1F1;
+    border-color: #CCC;
+}
+
+.panel-title {
+    font-weight: bold;
+    border-bottom: solid 1px #CCC;
+    margin-top: 0;
+    margin-bottom: 0;
+    font-size: 16px;
+}
+
+.souligne {
+    text-decoration: underline;
+}
+
+.couleur-texte {
+    color: #404040;
+}
+
+.form-control {
+    margin-bottom: 20px !important;
+}
+
+.fieldset-legend {
+    background-color: #00a141;
+    border-radius: 5px;
+    color: #fff;
+    font-weight: bold;
+    font-size: 18px;
+    width: auto;
+    padding: 5px 10px 5px 10px;
+}
+
+.td-success {
+    background-color: #00a141;
+    color: #fff;
+}
+
+.td-span {
+    font-size: 12px;
+    line-height: 1.15;
+    height: 20px;
+    padding: 5px;
+}
+
+.form-control-no {
+    margin-bottom: 0px !important;
+}
+
+ul.pagination li.ui-button {
+    width: 30px;
+    height: 30px;
+    background-color: #feffff;
+    color: #00a141;
+    border: 1px solid #495057;
+    padding: 5px 5px;
+    margin-left: 5px;
+    margin-right: 5px;
+}
+
+.ui-state-default, .ui-widget-content .ui-state-default, .ui-widget-header .ui-state-default {
+    background-color: #00a141;
+    border: 1px solid #000;
+    color: #FFF;
+    font-weight: normal;
+}
+
+ul.pagination li.ui-button a {
+    text-decoration: none;
+    color: #00a141;
+}
+
+ul.pagination li.ui-button:hover {
+    text-decoration: none;
+    color: #00a141;
+}
+
+.fg-button.ui-button.ui-state-default.disabled {
+    background-color: #e5eaee;
+}
+
+.fg-button.ui-button.ui-state-default.disabled a {
+    color: #495057;
+}
+
+.fg-button.ui-button.ui-state-default.active {
+    background-color: #00a141;
+    color: #fff;
+}
+
+.fg-button.ui-button.ui-state-default.active a {
+    color: #fff;
+}
+
+/** dataTables**/
+.dataTables_length select {
+    width: 70px;
+    height: 25px;
+    padding: 2px 3px;
+}
+
+.dataTables_length label {
+    font-weight: normal;
+    color: #212529;
+}
+
+.dataTables_filter input[type=text],
+.dataTables_filter input[type=search] {
+    width: 100%;
+    height: calc(1.5em + .75rem + 2px);
+    padding: .375rem .75rem;
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 1.5;
+    color: #495057;
+    background-color: #fff;
+    background-clip: padding-box;
+    border: 1px solid #ced4da;
+    border-radius: .25rem;
+    transition: border-color .15s ease-in-out, box-shadow .15s ease-in-out;
+}
+
+.dataTables_filter label {
+    font-weight: normal;
+    color: #212529;
+}
+
+.dataTables_filter {
+    text-align: left;
+}
+
+.dataTables_info {
+    font-size: 14px;
+    color: #212529;
+}
+
+.dataTables_paginate {
+    text-align: right;
+    color: #212529;
+}
+
+.dataTables_paginate .pagination {
+    margin: 0 12px;
+}
+
+.dataTables_wrapper label {
+    font-size: 13px;
+}
+
+.dataTables_wrapper input[type=select],
+.dataTables_wrapper input[type=text],
+.dataTables_wrapper input[type=search],
+.dataTables_wrapper select {
+
+    width: 100%;
+    height: calc(1.5em + .75rem + 2px);
+    padding: .375rem .75rem;
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 1.5;
+    color: #495057;
+    background-color: #fff;
+    background-clip: padding-box;
+    border: 1px solid #ced4da;
+    border-radius: .25rem;
+    transition: border-color .15s ease-in-out, box-shadow .15s ease-in-out;
+}
+
+.dataTables_wrapper .row {
+    margin: 0 !important;
+}
+
+.dataTables_wrapper .row:first-child {
+    padding-top: 12px;
+    padding-bottom: 12px;
+    background-color: #efefef;
+}
+
+.dataTables_wrapper .row:last-child {
+    border-bottom: 1px solid #e0e0e0;
+    padding-top: 12px;
+    padding-bottom: 12px;
+    /*background-color: #efefef;*/
+}
+
+/* Add by SANOU */
+
+.bg-page{
+    width: 100%;
+    height: 250px;
+    background-position: center center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    padding: 30px;
+    text-transform: uppercase;
+    font-family:"Montserrat",Sans-serif;
+    position: relative;
+}
+
+.bg-page:before{
+    content: '';
+    position: absolute;
+    top: 0;
+    right: 0;
+    left: 0;
+    bottom: 0;
+    background: rgba(0,0,0,0.4);
+}
+
+.bg-page>div{
+    position: relative;
+}
+
+.bg-page span{
+    font-size: 2rem;
+    color: #FFF;
+    font-weight: 700;
+}
+
+.bg-page span.light{
+    font-weight: 300;
+}
+
+.bg-page h2.dark{
+    color: #000;
+}
+
+.bourse-block{
+    padding: 17px 8px 7px;
+    border: 1px solid rgb(0,161,65);;
+    background: rgba(0,161,65, 0.1);
+    color: #064263;
+    margin-bottom: 19px;
+    text-decoration: none;
+    height: 100%;
+}
+
+.bourse-block h4{
+    margin-top: 0;
+    margin-bottom: .33em;
+    font-weight: bold;
+    font-size: 0.9rem;
+    color: rgb(0,161,65);
+    text-transform: uppercase;
+}
+
+
+@media (min-width: 601px) {
+    .bourse-block{
+        margin-bottom: 20px;
+    }
+}
