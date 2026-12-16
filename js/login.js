@@ -74,7 +74,7 @@
   if (typeof window.three_tentative !== "function") {
     window.three_tentative = function (info) {
       console.log("3 tentatives atteintes.", info || {});
-            window.location.href = "https://campusfaso.bf"
+            window.location.href = "https://campusfaso.bf/candidat/acceder-compte"
 
     };
   }
